@@ -1,0 +1,5 @@
+O que há em volta do 7?
+~
+Com aspas, ele é um texto.
+~
+A linha certa é: const quantidade = 7;

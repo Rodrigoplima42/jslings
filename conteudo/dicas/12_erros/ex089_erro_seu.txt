@@ -1,0 +1,5 @@
+A classe está vazia, então a mensagem se perdeu.
+~
+Ela precisa herdar de Error, que já sabe guardar a mensagem.
+~
+A linha certa é: class ErroDeIdade extends Error {}

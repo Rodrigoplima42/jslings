@@ -1,0 +1,5 @@
+Compare a seta do código com a do texto acima.
+~
+Ela é feita com um igual, e não com um hífen.
+~
+A linha certa é: const quadrado = (numero) => numero * numero;

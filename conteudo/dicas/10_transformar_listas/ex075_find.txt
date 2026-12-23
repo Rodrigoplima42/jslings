@@ -1,0 +1,5 @@
+Uma lista não tem um campo idade.
+~
+Use o método que devolve o próprio item.
+~
+Troque filter por find.

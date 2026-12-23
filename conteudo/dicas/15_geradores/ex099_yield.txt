@@ -1,0 +1,5 @@
+O return encerra o gerador de vez, sem entregar nada ao for.
+~
+Use a palavra que entrega um valor e faz uma pausa.
+~
+A linha certa é: yield numero;

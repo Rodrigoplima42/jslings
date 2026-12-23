@@ -1,0 +1,5 @@
+O que se quer na segunda conta é o resto.
+~
+O resto é calculado com outro símbolo.
+~
+A linha certa é: const sobram = 17 % 5;

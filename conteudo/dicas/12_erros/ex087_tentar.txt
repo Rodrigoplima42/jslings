@@ -1,0 +1,9 @@
+O segundo texto não pode ser lido. Nesse caso, a função deve devolver null.
+~
+Ponha a linha do return dentro de um try, seguido de um catch que devolve null.
+~
+try {
+  return JSON.parse(texto);
+} catch {
+  return null;
+}

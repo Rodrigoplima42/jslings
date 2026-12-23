@@ -1,0 +1,5 @@
+A idade é NaN, mas a comparação diz que não.
+~
+Comparar com === nunca funciona para o NaN. Há uma função para isso.
+~
+A linha certa é: const invalida = Number.isNaN(idade);

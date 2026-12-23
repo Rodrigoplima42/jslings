@@ -1,0 +1,5 @@
+O String faz do objeto o texto "[object Object]", que não é JSON.
+~
+Use a função que transforma um objeto em JSON.
+~
+A linha certa é: writeFileSync("jogo.json", JSON.stringify(jogo));

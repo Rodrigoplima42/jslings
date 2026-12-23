@@ -1,0 +1,5 @@
+O palpite é 3 e o segredo é 7, mas o programa diz que acertou.
+~
+A condição está guardando o segredo no palpite em vez de comparar os dois.
+~
+A linha certa é: if (palpite === segredo) {

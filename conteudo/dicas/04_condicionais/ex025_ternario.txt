@@ -1,0 +1,5 @@
+Quem é sócio paga menos.
+~
+O valor de quando a condição é verdadeira vem logo depois do ?
+~
+A linha certa é: const preco = socio ? 10 : 20;

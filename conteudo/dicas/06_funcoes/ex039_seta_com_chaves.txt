@@ -1,0 +1,5 @@
+A função devolveu undefined. As chaves mudaram a regra.
+~
+Ou acrescente a palavra que devolve o valor, ou tire as chaves.
+~
+A linha de dentro é: return preco * 0.9;

@@ -1,0 +1,5 @@
+Um lado é um texto e o outro é um número. A comparação deveria dar false.
+~
+Use a comparação que não converte os tipos.
+~
+A linha certa é: const confere = senha === 123;

@@ -1,0 +1,5 @@
+O resultado foi uma lista de true e false. O map transforma, e não escolhe.
+~
+A função está certa. Só o método precisa mudar.
+~
+Troque map por filter.

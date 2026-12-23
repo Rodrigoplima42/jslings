@@ -1,0 +1,5 @@
+Mudar a cópia mudou o original. Quantas listas existem?
+~
+Crie uma lista nova com os itens da primeira.
+~
+A linha certa é: const copia = [...original];

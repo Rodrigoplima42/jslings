@@ -1,0 +1,5 @@
+O programa para um número antes. Quando i chega a 3, a condição é verdadeira?
+~
+Inclua o 3 na condição.
+~
+A linha certa é: for (let i = 1; i <= 3; i++) {

@@ -1,0 +1,5 @@
+Quem chama lerTexto é a classe, e não um ponto já criado.
+~
+Falta uma palavra antes do nome do método.
+~
+A linha certa é: static lerTexto(texto) {

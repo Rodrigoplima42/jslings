@@ -1,0 +1,5 @@
+A Ana está na posição 0. O que o ? entende desse número?
+~
+Use o método que responde true ou false.
+~
+Troque indexOf por includes.

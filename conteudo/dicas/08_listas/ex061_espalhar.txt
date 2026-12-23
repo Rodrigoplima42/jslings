@@ -1,0 +1,5 @@
+O resultado foi NaN porque uma lista não é um número.
+~
+Espalhe as notas dentro dos parênteses.
+~
+A linha certa é: teste.igual(Math.max(...notas), 9);

@@ -1,0 +1,5 @@
+A porta só é fechada se der erro.
+~
+Use o bloco que roda sempre.
+~
+Troque catch por finally.

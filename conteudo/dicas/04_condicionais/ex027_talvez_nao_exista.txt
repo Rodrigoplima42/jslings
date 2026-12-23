@@ -1,0 +1,5 @@
+A Ana não tem endereço, e o programa tenta ler a rua dele.
+~
+Troque um dos pontos por ?.
+~
+A linha certa é: const rua = pessoa.endereco?.rua;

@@ -1,0 +1,5 @@
+Quando o forEach chama marcar, o this é undefined.
+~
+Passe ao forEach uma função com seta que chame placar.marcar().
+~
+A linha certa é: [1, 2, 3].forEach(() => placar.marcar());

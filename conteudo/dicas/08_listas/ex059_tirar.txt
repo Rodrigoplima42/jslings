@@ -1,0 +1,5 @@
+A fila continua igual. O método usado muda a lista?
+~
+Troque pelo de nome parecido.
+~
+A linha certa é: fila.splice(1, 1);

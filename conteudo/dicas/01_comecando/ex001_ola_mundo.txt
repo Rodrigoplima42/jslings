@@ -1,0 +1,5 @@
+Conte os parênteses da linha: quantos abrem e quantos fecham?
+~
+Falta um ) depois das aspas e antes do ponto e vírgula.
+~
+A linha certa é: console.log("Olá, mundo!");

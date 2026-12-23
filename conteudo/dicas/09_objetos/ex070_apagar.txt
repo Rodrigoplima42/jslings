@@ -1,0 +1,5 @@
+O in pergunta se o campo existe, e ele ainda existe.
+~
+Apague o campo em vez de esvaziá-lo.
+~
+A linha certa é: delete conta.senha;

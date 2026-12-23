@@ -1,0 +1,5 @@
+Os colchetes criaram um campo no objeto, e não um par no mapa.
+~
+Use o método que guarda um par.
+~
+A linha certa é: estoque.set("café", 10);

@@ -1,0 +1,5 @@
+Compare a ordem dos dois símbolos com a do texto acima.
+~
+Com =- o JavaScript entende "saldo recebe menos 30".
+~
+A linha certa é: saldo -= 30;

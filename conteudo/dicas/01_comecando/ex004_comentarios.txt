@@ -1,0 +1,5 @@
+Uma das linhas é português, e não JavaScript.
+~
+Um comentário começa com duas barras.
+~
+Escreva // antes de "Esta linha".

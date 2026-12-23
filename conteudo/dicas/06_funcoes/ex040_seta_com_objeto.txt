@@ -1,0 +1,5 @@
+A função devolveu undefined porque as chaves viraram um bloco.
+~
+Coloque o objeto inteiro entre parênteses.
+~
+A linha certa é: const criarPet = (nome) => ({ nome: nome });

@@ -1,0 +1,5 @@
+A ordem de chegada se perdeu.
+~
+Use o método que devolve uma cópia.
+~
+A linha certa é: const alfabetica = chegada.toSorted();

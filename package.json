@@ -1,0 +1,7 @@
+{
+  "name": "jslings",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "imports": { "#teste": "./teste.js" }
+}

@@ -1,0 +1,5 @@
+A lista saiu cheia de undefined. O que a função devolve?
+~
+Com chaves depois da seta, falta o return. Sem elas, ele não é preciso.
+~
+precos.map((preco) => preco * 2)

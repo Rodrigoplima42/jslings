@@ -1,0 +1,5 @@
+Basta uma nota abaixo de 5 para haver uma vermelha.
+~
+Troque "todos" por "algum".
+~
+Troque every por some.

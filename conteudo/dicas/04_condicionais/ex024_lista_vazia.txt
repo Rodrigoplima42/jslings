@@ -1,0 +1,5 @@
+A lista está vazia, mas o if a trata como verdadeira.
+~
+Pergunte pelo tamanho da lista, e não pela lista.
+~
+A linha certa é: if (carrinho.length > 0) {

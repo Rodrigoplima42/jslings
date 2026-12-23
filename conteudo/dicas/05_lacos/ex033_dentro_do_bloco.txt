@@ -1,0 +1,5 @@
+Depois do laço, a variável maior não existe mais.
+~
+Além disso, ela volta a zero a cada volta. Onde ela deveria nascer?
+~
+Passe a linha let maior = 0; para antes do for.

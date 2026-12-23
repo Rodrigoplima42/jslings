@@ -1,0 +1,5 @@
+O valor de pontos muda na segunda linha. A primeira permite isso?
+~
+Troque a palavra que cria a variável.
+~
+A linha certa é: let pontos = 0;

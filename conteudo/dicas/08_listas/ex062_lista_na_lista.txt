@@ -1,0 +1,5 @@
+Não há linha na posição 2: as posições começam em zero.
+~
+O 6 está na segunda linha e na terceira coluna.
+~
+A linha certa é: const seis = tabela[1][2];

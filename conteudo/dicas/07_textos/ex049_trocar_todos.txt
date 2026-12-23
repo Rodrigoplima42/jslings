@@ -1,0 +1,5 @@
+Só o primeiro "um" foi trocado.
+~
+Use o método que troca todos.
+~
+A linha certa usa frase.replaceAll("um", "dois")

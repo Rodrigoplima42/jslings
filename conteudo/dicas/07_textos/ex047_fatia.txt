@@ -1,0 +1,5 @@
+Veio só o "1". O fim entra no pedaço?
+~
+O fim é a posição depois da última letra que você quer.
+~
+A linha certa é: const mes = data.slice(5, 7);

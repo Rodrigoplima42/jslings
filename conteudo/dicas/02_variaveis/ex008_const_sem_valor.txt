@@ -1,0 +1,5 @@
+A cidade nunca muda, então pode continuar sendo const.
+~
+Junte as duas primeiras linhas em uma.
+~
+A linha certa é: const cidade = "Recife";

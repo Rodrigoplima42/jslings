@@ -1,0 +1,5 @@
+O resultado foi undefined.
+~
+Use o método que cria uma lista nova com os resultados.
+~
+Troque forEach por map.

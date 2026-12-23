@@ -1,0 +1,5 @@
+A função recebe três números soltos, mas o for espera uma lista.
+~
+Junte os valores em uma lista, com três pontos.
+~
+A linha certa é: function somar(...numeros) {

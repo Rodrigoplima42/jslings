@@ -1,0 +1,5 @@
+Um texto não tem um campo message.
+~
+Crie um Error com esse texto e lance-o.
+~
+throw new Error("saldo insuficiente");

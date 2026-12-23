@@ -1,0 +1,5 @@
+O JavaScript diz que precos não pode ser percorrido.
+~
+Transforme o objeto em uma lista de pares.
+~
+A linha certa é: for (const [nome, preco] of Object.entries(precos)) {

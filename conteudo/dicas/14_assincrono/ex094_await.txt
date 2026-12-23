@@ -1,0 +1,5 @@
+Uma função async sempre devolve uma promessa.
+~
+Espere pelo valor antes de guardá-lo.
+~
+A linha certa é: const preco = await buscarPreco();

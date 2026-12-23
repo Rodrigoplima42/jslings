@@ -1,0 +1,5 @@
+Compare as duas linhas do constructor.
+~
+Uma delas guarda o valor nele mesmo, e não no objeto.
+~
+A linha certa é: this.saldo = saldo;

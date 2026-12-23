@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="jslings">
+  <title>jslings</title>
+  <circle cx="120" cy="120" r="112" fill="#A8DB7C"/>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#6BAA45" stroke-width="6"/>
+  <!-- asas -->
+  <g>
+    <path d="M76 104 C44 104 20 84 24 62 C28 42 56 44 70 62 C80 74 84 90 82 102 Z" fill="#EAF7FF" stroke="#A9CFE3" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M70 94 C58 86 46 76 42 64" fill="none" stroke="#A9CFE3" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(240 0) scale(-1 1)">
+    <path d="M76 104 C44 104 20 84 24 62 C28 42 56 44 70 62 C80 74 84 90 82 102 Z" fill="#EAF7FF" stroke="#A9CFE3" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M70 94 C58 86 46 76 42 64" fill="none" stroke="#A9CFE3" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- antenas -->
+  <path d="M104 56 C100 40 94 32 84 28 M136 56 C140 40 146 32 156 28" fill="none" stroke="#3A2A1C" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="83" cy="27" r="6.500" fill="#3A2A1C"/><circle cx="157" cy="27" r="6.500" fill="#3A2A1C"/>
+  <!-- corpo, com as listras -->
+  <clipPath id="corpo"><path d="M120 50 C158 50 176 76 176 108 C176 142 164 166 120 166 C76 166 64 142 64 108 C64 76 82 50 120 50 Z"/></clipPath>
+  <g clip-path="url(#corpo)">
+    <rect x="60" y="46" width="120" height="124" fill="#FFCB2E"/>
+    <path d="M60 121 Q120 133 180 121 V139 Q120 151 60 139 Z" fill="#3A2A1C"/>
+    <path d="M92 40 H148 L143 60 Q120 68 97 60 Z" fill="#3A2A1C"/>
+  </g>
+  <path d="M120 50 C158 50 176 76 176 108 C176 142 164 166 120 166 C76 166 64 142 64 108 C64 76 82 50 120 50 Z" fill="none" stroke="#C98F12" stroke-width="3"/>
+  <ellipse cx="96" cy="87" rx="9" ry="11" fill="9.5"/><circle cx="99" cy="83" r="3.4" fill="#FFFFFF"/>
+  <ellipse cx="144" cy="87" rx="9" ry="11" fill="9.5"/><circle cx="147" cy="83" r="3.4" fill="#FFFFFF"/>
+  <path d="M109 101 Q120 112 131 101" fill="none" stroke="#3A2A1C" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="80" cy="103" rx="8" ry="5" fill="#FF9B7A" opacity="0.85"/>
+  <ellipse cx="160" cy="103" rx="8" ry="5" fill="#FF9B7A" opacity="0.85"/>
+  <!-- terminal -->
+  <rect x="36" y="138" width="168" height="80" rx="12" fill="#1C2733" stroke="#46586B" stroke-width="3"/>
+  <circle cx="52" cy="151" r="3.6" fill="#FF6B5E"/><circle cx="64" cy="151" r="3.6" fill="#FFC043"/><circle cx="76" cy="151" r="3.6" fill="#3DD68C"/>
+  <path d="M54 169 l10 10 M64 169 l-10 10" stroke="#FF6B5E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 174 H128" stroke="#5B6B7C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M52 197 l6 6 l10 -12" fill="none" stroke="#3DD68C" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 197 H160" stroke="#3DD68C" stroke-width="6" stroke-linecap="round"/>
+  <!-- patinhas -->
+  <path d="M100 135 V148 M140 135 V148" stroke="#3A2A1C" stroke-width="10" stroke-linecap="round"/>
+</svg>

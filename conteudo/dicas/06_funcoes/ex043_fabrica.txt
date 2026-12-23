@@ -1,0 +1,5 @@
+A cada chamada, a conta volta a zero.
+~
+Crie a variável na função de fora, para que ela sobreviva entre as chamadas.
+~
+Passe let conta = 0; para a linha antes do return de fora.

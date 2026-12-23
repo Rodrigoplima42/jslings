@@ -1,0 +1,5 @@
+Compare o começo da linha com o dos exercícios anteriores.
+~
+Uma letra está maiúscula e deveria ser minúscula.
+~
+A linha certa é: console.log("Cheguei!");

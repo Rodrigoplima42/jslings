@@ -1,0 +1,5 @@
+Quanto são 10 centavos mais 20 centavos?
+~
+Some os centavos, entre parênteses, e divida o resultado por 100.
+~
+A linha certa é: const total = (10 + 20) / 100;

@@ -1,0 +1,5 @@
+Há três valores entre os parênteses. O que os separa?
+~
+Faltam duas vírgulas.
+~
+A linha certa é: console.log("Eu tenho", 2, "gatos");

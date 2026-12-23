@@ -1,0 +1,5 @@
+Compare com o exercício anterior. O que havia em volta do texto?
+~
+Coloque aspas antes de Bom e depois de dia.
+~
+A linha certa é: console.log("Bom dia");

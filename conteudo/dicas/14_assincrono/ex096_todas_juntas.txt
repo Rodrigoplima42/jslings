@@ -1,0 +1,5 @@
+O await espera uma promessa, e isso é uma lista delas.
+~
+Junte todas em uma promessa só.
+~
+A linha certa é: const valores = await Promise.all(promessas);

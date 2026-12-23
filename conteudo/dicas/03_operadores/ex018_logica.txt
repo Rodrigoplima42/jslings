@@ -1,0 +1,5 @@
+Para entrar, é preciso ter o ingresso e também a idade.
+~
+Troque "ou" por "e".
+~
+A linha certa é: const entra = temIngresso && idade >= 18;

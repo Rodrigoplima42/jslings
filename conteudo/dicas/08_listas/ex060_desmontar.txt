@@ -1,0 +1,5 @@
+Que símbolos cercam uma lista?
+~
+As chaves procuram pelo nome, e não pela posição.
+~
+A linha certa é: const [primeiro, segundo] = podio;

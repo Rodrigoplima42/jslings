@@ -1,0 +1,5 @@
+A função usa await, mas não avisa que é assíncrona.
+~
+Falta uma palavra antes de function.
+~
+A linha certa é: async function saudar() {

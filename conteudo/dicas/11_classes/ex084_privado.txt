@@ -1,0 +1,5 @@
+O # impede que alguém de fora mexa no saldo.
+~
+A classe tem um método para isso.
+~
+A linha certa é: cofre.guardar(100);

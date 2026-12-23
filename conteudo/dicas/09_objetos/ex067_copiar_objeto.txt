@@ -1,0 +1,5 @@
+O verde sumiu. Quem veio por último?
+~
+Espalhe o padrão primeiro e só depois diga o que muda.
+~
+A linha certa é: const meu = { ...padrao, cor: "verde" };

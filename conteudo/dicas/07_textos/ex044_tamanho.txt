@@ -1,0 +1,5 @@
+O JavaScript diz que length não é uma função.
+~
+Apague os parênteses que o chamam.
+~
+A linha certa é: teste.igual(palavra.length, 6);

@@ -1,0 +1,5 @@
+Quantos valores a função pede? E quantos ela recebe?
+~
+Falta a altura. Quanto ela precisa ser para a área dar 12?
+~
+A linha certa é: teste.igual(area(4, 3), 12);

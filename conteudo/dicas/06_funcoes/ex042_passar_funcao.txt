@@ -1,0 +1,5 @@
+Quem deve chamar bater: esta linha ou a função duasVezes?
+~
+Passe a função sem chamá-la.
+~
+A linha certa é: duasVezes(bater);

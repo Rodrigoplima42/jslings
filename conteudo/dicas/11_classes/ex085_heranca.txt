@@ -1,0 +1,5 @@
+Quem guarda o nome é o constructor de Animal. Alguém o chamou?
+~
+Chame super, passando o nome, antes da linha do this.
+~
+Acrescente no começo do constructor: super(nome);

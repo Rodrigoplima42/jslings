@@ -1,0 +1,5 @@
+O 10 ficou antes do 9, como em ordem alfabética.
+~
+Passe ao sort a função do texto acima.
+~
+A linha certa é: numeros.sort((a, b) => a - b);

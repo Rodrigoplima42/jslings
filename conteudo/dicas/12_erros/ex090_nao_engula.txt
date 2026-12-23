@@ -1,0 +1,6 @@
+Um texto quebrado dá SyntaxError. Já "null" é um JSON válido, e o erro é outro.
+~
+Só devolva 0 se o erro for um SyntaxError. Se não for, use throw.
+~
+if (erro instanceof SyntaxError) return 0;
+throw erro;

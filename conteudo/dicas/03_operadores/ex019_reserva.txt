@@ -1,0 +1,5 @@
+A pessoa escolheu 0, mas o programa trocou por 50.
+~
+Use o operador que só troca null e undefined.
+~
+A linha certa é: const volume = escolhido ?? 50;

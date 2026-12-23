@@ -1,0 +1,5 @@
+O módulo node:path não tem nada chamado nomeBase.
+~
+O nome certo está no texto acima. São dois lugares.
+~
+Use basename nas duas linhas.

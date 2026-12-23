@@ -1,0 +1,5 @@
+As posições de "gato" vão de 0 a 3.
+~
+A primeira é a posição 0. Para a última, use um número negativo.
+~
+palavra.at(0) e palavra.at(-1)

@@ -1,0 +1,5 @@
+Depois do map, só restam os nomes. Eles têm preço?
+~
+Escolha os produtos antes de pegar os nomes.
+~
+Troque a ordem: primeiro o filter, depois o map.

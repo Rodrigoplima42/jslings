@@ -1,0 +1,10 @@
+Faça na ordem: lerPedido, depois quanto, depois atender. A cada uma que ficar
+pronta, mais linhas passam.
+~
+Em lerPedido, use split(" ") e confira o length. O Number faz do último pedaço um
+número, e o Number.isInteger diz se ele é inteiro. Para cada regra, um if com
+throw new ErroDePedido("...").
+~
+Em quanto, junte o get do mapa com ??.
+Em atender, some a quantidade se a ação for "entra" e subtraia se for "sai". Se o
+resultado ficar negativo, lance o erro. Se não, guarde com set e devolva.

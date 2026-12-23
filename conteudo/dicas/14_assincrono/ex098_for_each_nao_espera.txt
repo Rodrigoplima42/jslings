@@ -1,0 +1,7 @@
+Quando o teste roda, nada foi salvo ainda.
+~
+Troque o forEach por um for...of com o mesmo await dentro.
+~
+for (const item of ["a", "b"]) {
+  await guardar(salvos, item);
+}

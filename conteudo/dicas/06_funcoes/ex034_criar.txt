@@ -1,0 +1,7 @@
+A última linha chama uma função que não existe.
+~
+Comece com function saudar() e um par de chaves.
+~
+function saudar() {
+  console.log("Bom dia!");
+}

@@ -1,0 +1,5 @@
+A const não deixa trocar a lista. Mas será que é preciso trocar?
+~
+Acrescente o café à lista que já existe.
+~
+A linha certa é: compras.push("café");

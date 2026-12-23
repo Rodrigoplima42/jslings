@@ -1,0 +1,5 @@
+O objeto tem um campo chamado "escolha"?
+~
+Use o que está dentro da variável, com colchetes.
+~
+A linha certa é: teste.igual(precos[escolha], 8);

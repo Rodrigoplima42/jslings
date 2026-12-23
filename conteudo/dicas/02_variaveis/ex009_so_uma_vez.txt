@@ -1,0 +1,5 @@
+A variável cor já existe quando a segunda linha chega.
+~
+Na segunda linha, apague a palavra que cria variáveis.
+~
+A segunda linha certa é: cor = "verde";

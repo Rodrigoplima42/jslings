@@ -1,0 +1,5 @@
+Sem nome, a saudação sai com "undefined".
+~
+Dê ao parâmetro o valor "visitante".
+~
+A linha certa é: function saudacao(nome = "visitante") {

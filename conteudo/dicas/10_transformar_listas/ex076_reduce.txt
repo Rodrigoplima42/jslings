@@ -1,0 +1,5 @@
+Quanto deve dar a soma de uma lista vazia?
+~
+Passe o valor inicial como segundo argumento do reduce.
+~
+lista.reduce((total, numero) => total + numero, 0)

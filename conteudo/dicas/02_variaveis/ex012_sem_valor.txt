@@ -1,0 +1,6 @@
+Quanto vale total antes da soma?
+~
+O resultado foi NaN, que quer dizer "não é um número": undefined + 5 não faz
+sentido.
+~
+Dê um valor à variável antes de somar: let total = 0;

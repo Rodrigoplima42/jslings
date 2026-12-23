@@ -1,0 +1,5 @@
+A conta é feita, mas para onde vai o resultado?
+~
+Falta uma palavra no começo da linha da conta.
+~
+A linha certa é: return numero * 2;

@@ -1,0 +1,5 @@
+De que tipo é digitado? Olhe as aspas.
+~
+Converta o texto antes de somar.
+~
+A linha certa é: const total = Number(digitado) + 3;

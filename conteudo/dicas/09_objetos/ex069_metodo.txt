@@ -1,0 +1,7 @@
+Dentro de uma função com seta, o this não é o cachorro.
+~
+Reescreva latir sem a seta, com chaves e return.
+~
+latir() {
+  return `${this.nome} faz au`;
+},

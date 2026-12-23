@@ -1,0 +1,5 @@
+A pessoa tem um campo chamado anos?
+~
+Pegue o campo idade e dê a ele o nome anos.
+~
+A linha certa é: const { nome, idade: anos } = pessoa;

@@ -1,0 +1,5 @@
+O texto apareceu com o ${nome}. Que símbolo há em volta dele?
+~
+Troque as aspas por crases.
+~
+A linha certa é: console.log(`Olá, ${nome}!`);

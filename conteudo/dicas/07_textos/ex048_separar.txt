@@ -1,0 +1,5 @@
+O que separa as partes da data?
+~
+O split precisa cortar nos hífens, e não nos espaços.
+~
+A linha certa é: const partes = data.split("-");

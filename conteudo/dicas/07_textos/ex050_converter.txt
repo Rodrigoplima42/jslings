@@ -1,0 +1,5 @@
+O Number não aceita as letras do fim.
+~
+Use a função que para de ler quando o número acaba.
+~
+A linha certa é: teste.igual(parseInt(largura, 10), 120);

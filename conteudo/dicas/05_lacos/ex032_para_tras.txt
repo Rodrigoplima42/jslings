@@ -1,0 +1,5 @@
+O programa não mostra nada. Com i valendo 3, a condição é verdadeira?
+~
+O laço deve continuar enquanto i for maior ou igual a 1.
+~
+A linha certa é: for (let i = 3; i >= 1; i--) {

@@ -1,0 +1,5 @@
+O total deu NaN. Quanto vale o campo que foi lido?
+~
+Compare, letra por letra, o nome do campo nas duas linhas.
+~
+O campo é preco, sem cedilha.

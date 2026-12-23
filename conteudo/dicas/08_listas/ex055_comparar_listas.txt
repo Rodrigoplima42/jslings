@@ -1,0 +1,6 @@
+São duas listas diferentes com o mesmo conteúdo.
+~
+Confira se os tamanhos são iguais e se cada item de a é igual ao de b na mesma
+posição.
+~
+a.length === b.length && a.every((item, i) => item === b[i])

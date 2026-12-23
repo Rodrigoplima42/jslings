@@ -1,0 +1,5 @@
+A lista tem 3 itens. Qual é a posição do último?
+~
+Use a posição 2 ou, melhor ainda, o at com um número negativo.
+~
+A linha certa é: const ultima = notas.at(-1);

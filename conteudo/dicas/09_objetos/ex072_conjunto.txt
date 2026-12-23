@@ -1,0 +1,5 @@
+Os repetidos já sumiram, mas o resultado ainda não é uma lista.
+~
+Use os três pontos dentro de colchetes.
+~
+A linha certa é: const unicos = [...new Set(sorteados)];

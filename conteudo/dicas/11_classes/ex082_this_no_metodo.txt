@@ -1,0 +1,5 @@
+Dentro de area, não existe uma variável chamada largura.
+~
+A largura e a altura estão guardadas no objeto.
+~
+A linha certa é: return this.largura * this.altura;

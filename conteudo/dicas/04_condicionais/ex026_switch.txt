@@ -1,0 +1,5 @@
+Apareceram duas mensagens. O que impede o caso 1 de continuar para o próximo?
+~
+Falta um break no caso 7.
+~
+Acrescente break; depois de console.log("Sábado");

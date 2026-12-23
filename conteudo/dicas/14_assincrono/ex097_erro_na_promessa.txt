@@ -1,0 +1,5 @@
+O catch está lá, mas o erro só acontece depois que a função já saiu do try.
+~
+Espere pela promessa ainda dentro do try.
+~
+A linha certa é: return await baixar();

@@ -1,0 +1,5 @@
+Apareceram números no lugar dos nomes.
+~
+A palavra do meio está trocada.
+~
+A linha certa é: for (const nome of nomes) {
