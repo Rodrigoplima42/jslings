@@ -1,0 +1,22 @@
+Quem vem antes?
+
+O sort não sabe o que há na sua lista. Na dúvida, transforma tudo em texto e
+compara letra por letra, como em um dicionário. O 1 vem antes do 9, e por
+isso "10" vem antes de "9".
+
+A função que você passa responde a uma pergunta por vez: destes dois, quem
+vem antes? Negativo é o primeiro, positivo é o segundo, zero tanto faz. Isso
+serve para qualquer critério:
+
+    ["banana", "uva", "maçã"].sort((a, b) => a.length - b.length)
+    // ["uva", "maçã", "banana"]
+
+Com palavras há outra surpresa, porque os acentos ficam depois do z. O
+localeCompare resolve:
+
+    ["é", "z", "a"].sort()   // ["a", "z", "é"]
+    ["é", "z", "a"].sort((a, b) => a.localeCompare(b))
+    // ["a", "é", "z"]
+
+Onde se erra: devolver a > b, que é true ou false. O sort espera um número
+com sinal, e sem o negativo a ordem sai errada.

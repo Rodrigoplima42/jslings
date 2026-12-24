@@ -1,0 +1,27 @@
+Transformar em lista
+
+O for...of pede algo que tenha uma ordem para percorrer. Listas, textos, Map
+e Set têm. Um objeto comum, não, e a mensagem "is not iterable" diz isso.
+
+Há três funções que fazem de um objeto uma lista. Escolha pelo que você
+precisa:
+
+    const estoque = { uva: 3, pera: 8 };
+    Object.keys(estoque)      // ["uva", "pera"]
+    Object.values(estoque)    // [3, 8]
+    Object.entries(estoque)   // [["uva", 3], ["pera", 8]]
+
+O caminho de volta também existe:
+
+    Object.fromEntries([["a", 1], ["b", 2]])   // { a: 1, b: 2 }
+
+Com as entries e a fromEntries, tudo o que serve para listas passa a servir
+para objetos.
+
+A ordem é a de criação, menos para nomes que parecem números. Esses vêm
+antes, do menor para o maior:
+
+    Object.keys({ b: 0, 2: 0, 1: 0 })   // ["1", "2", "b"]
+
+Onde se erra: contar com a ordem de um objeto cujas chaves são números. Para
+isso, use um Map.

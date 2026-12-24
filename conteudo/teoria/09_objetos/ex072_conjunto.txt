@@ -1,0 +1,25 @@
+Uma coleção sem repetidos
+
+Um Set só responde a uma pergunta: isto está aqui? Em compensação, responde
+muito rápido, mesmo com um milhão de itens. O includes de uma lista precisa
+olhar um por um.
+
+    const vistos = new Set("arara");
+    vistos.size       // 2
+    vistos.has("r")   // true
+    vistos.add("a");
+    vistos.size       // 2
+
+Pôr de novo o que já existe não faz nada, e não dá erro.
+
+Ele guarda a ordem de entrada, mas não tem posições. Por isso vistos[0] é
+undefined, e métodos como map e filter não existem nele.
+
+Há contas de conjuntos prontas, como união e interseção:
+
+    new Set([1, 2]).union(new Set([2, 3])).size   // 3
+
+Onde se erra: esperar que ele junte objetos iguais. Ele compara como o ===,
+então dois objetos com os mesmos campos são dois:
+
+    new Set([{ a: 1 }, { a: 1 }]).size   // 2

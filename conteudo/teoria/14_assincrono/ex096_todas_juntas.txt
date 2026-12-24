@@ -1,0 +1,23 @@
+Todos os pedidos de uma vez
+
+Em um restaurante, ninguém pede o prato do primeiro, espera chegar e só
+então pede o do segundo. Os pedidos vão juntos, e a mesa espera pelo mais
+demorado.
+
+    const esperar = (ms, valor) =>
+      new Promise((pronto) => setTimeout(() => pronto(valor), ms));
+
+    const inicio = Date.now();
+    const pedidos = [esperar(100, "sopa"), esperar(80, "suco")];
+    await Promise.all(pedidos)    // ["sopa", "suco"]
+    Date.now() - inicio < 180     // true
+
+As respostas vêm na ordem dos pedidos, e não na ordem de chegada.
+
+O trabalho começa quando a promessa é criada. O all só espera.
+
+Se uma falha, o all falha também, na hora, sem esperar as outras. Quando
+você quer saber o resultado de cada uma, existe o Promise.allSettled.
+
+Onde se erra: dar await em uma lista. Uma lista não é uma promessa, mesmo
+cheia delas, e o await a devolve como está.

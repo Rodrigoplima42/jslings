@@ -1,0 +1,30 @@
+Dar nome ao problema
+
+Com um tipo próprio, quem pega o erro sabe o que aconteceu sem precisar ler
+a mensagem. E o erro pode levar dados com ele:
+
+    class ErroDeEstoque extends Error {
+      constructor(falta) {
+        super(`faltam ${falta}`);
+        this.falta = falta;
+      }
+    }
+
+    const e = new ErroDeEstoque(3);
+    e.message                    // "faltam 3"
+    e.falta                      // 3
+    e instanceof ErroDeEstoque   // true
+    e instanceof Error           // true
+
+Ele é das duas classes ao mesmo tempo. Quem quer pegar qualquer erro
+continua pegando este.
+
+Uma surpresa: o name não muda sozinho.
+
+    e.name   // "Error"
+
+Se quiser que ele apareça nas mensagens, escreva name = "ErroDeEstoque" no
+alto da classe.
+
+Onde se erra: decidir pela mensagem, procurando palavras nela. Um dia alguém
+corrige uma vírgula no texto, e o programa para de reconhecer o erro.

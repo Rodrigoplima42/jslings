@@ -1,0 +1,24 @@
+Uma bola de neve
+
+O reduce leva um valor de item em item, e cada um o modifica um pouco. No
+fim, sobra o que a bola juntou. Com produto, o começo é 1:
+
+    [2, 3, 4].reduce((total, n) => total * n, 1)   // 24
+
+O resultado não precisa ser um número. Este conta votos em um objeto:
+
+    const votos = ["sim", "não", "sim"];
+    const conta = votos.reduce((soma, voto) => {
+      soma[voto] = (soma[voto] ?? 0) + 1;
+      return soma;
+    }, {});
+    conta.sim   // 2
+
+O valor inicial é também a resposta para a lista vazia. Pense: qual é a soma
+de nada? E o produto de nada?
+
+Onde se erra: esquecer o return na versão com chaves. Na segunda volta, o
+acumulado já é undefined.
+
+Nem tudo precisa dele. Se você demorou para entender o que escreveu, um for
+com uma variável diz a mesma coisa com mais calma.

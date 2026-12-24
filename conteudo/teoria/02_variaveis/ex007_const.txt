@@ -1,0 +1,22 @@
+Uma promessa a quem lê
+
+const diz que o nome vai valer a mesma coisa até o fim. Quem lê não precisa
+procurar no resto do código se alguém mexeu.
+
+    const pi = 3.14;
+    pi = 3;   // TypeError
+    pi        // 3.14
+
+O erro só aparece quando a linha roda. Antes dela, o programa funciona
+normalmente.
+
+O const prende o nome, e não o valor. Se o valor for uma lista, dá para
+acrescentar itens nela. O que não dá é ligar o nome a outra lista. Isso
+volta mais adiante.
+
+O costume é começar sempre com const, e só mudar para let quando for
+preciso. Assim, cada let do programa é um aviso: este aqui muda.
+
+Onde se erra: trocar const por let sem pensar, só para o erro sumir.
+Pergunte antes se aquele valor devia mesmo mudar. Às vezes, o valor novo
+merece um nome novo.

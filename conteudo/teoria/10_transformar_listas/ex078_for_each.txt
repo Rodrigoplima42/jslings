@@ -1,0 +1,21 @@
+Só pelo efeito
+
+O map faz perguntas e guarda as respostas. O forEach dá ordens e não quer
+saber de resposta. Por isso ele devolve sempre undefined, qualquer que seja
+a função.
+
+    let soma = 0;
+    [1, 2, 3].forEach((n) => { soma += n; })   // undefined
+    soma                                       // 6
+
+Ele serve para efeitos: mostrar na tela, gravar, mudar algo de fora.
+
+Um for...of faz o mesmo e pode mais. Com ele dá para usar break, dar return
+no meio e esperar com await. O forEach vai sempre até o fim.
+
+Uma regra ajuda a escolher. Você quer uma lista nova? map. Quer só fazer
+algo com cada item? for...of ou forEach.
+
+Onde se erra: emendar algo depois dele. Um ponto após o forEach é pedir um
+campo de undefined, e o programa cai. Se precisa continuar a corrente, ele
+deve ser o último, ou não estar nela.

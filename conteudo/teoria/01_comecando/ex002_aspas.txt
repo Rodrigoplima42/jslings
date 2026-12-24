@@ -1,0 +1,24 @@
+Código ou texto
+
+As aspas dizem onde um texto começa e onde acaba. O que está fora delas é
+lido como código: nomes, contas, comandos.
+
+    console.log("3 + 4");   // 3 + 4
+    console.log(3 + 4);     // 7
+
+Se o próprio texto tem aspas, use as do outro tipo em volta, ou ponha uma
+barra invertida antes de cada uma:
+
+    console.log('Ela disse "oi"');       // Ela disse "oi"
+    console.log("Ela disse \"oi\"");     // Ela disse "oi"
+
+A barra também cria caracteres especiais. \n é uma quebra de linha: duas
+teclas no arquivo, e um caractere só no texto.
+
+    "a\nb".length   // 3
+
+O tipo de aspas não muda nada no valor. Escolha um e use sempre o mesmo.
+
+Onde se erra: copiar código de um site ou de um editor de textos que troca
+as aspas retas por curvas. Elas são parecidas, mas o JavaScript não as
+entende.

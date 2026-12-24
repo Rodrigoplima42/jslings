@@ -1,0 +1,27 @@
+Tirar da caixa
+
+Uma lista é um valor só. Para quem espera vários, os três pontos abrem a
+caixa e entregam o conteúdo, item por item.
+
+    const a = [1, 2];
+    const b = [3];
+    [0, ...a, ...b]   // [0, 1, 2, 3]
+    b.push(...a);
+    b                 // [3, 1, 2]
+
+Serve para juntar listas e para copiar. E funciona com tudo o que se
+percorre, inclusive textos:
+
+    [..."sol"]   // ["s", "o", "l"]
+
+São os mesmos três pontos dos parâmetros de uma função. Lá eles juntam, e
+aqui espalham. Quem decide é o lugar.
+
+Uma curiosidade: sem nenhum número, o maior é o menor valor possível, para
+que qualquer outro ganhe dele.
+
+    Math.max()   // -Infinity
+
+Onde se erra: espalhar uma lista gigantesca em uma chamada. Cada item vira
+um argumento, e há um limite. Com centenas de milhares, o programa cai.
+Nesse caso, use um laço.

@@ -1,0 +1,23 @@
+Anotações para pessoas
+
+O JavaScript pula os comentários. Eles não aparecem na tela nem mudam o
+resultado.
+
+Além das duas barras, há a forma com asterisco, que pode ocupar várias
+linhas ou ficar no meio de uma:
+
+    const total = 10 /* reais */ + 5;
+    total   // 15
+
+Dentro de um texto, as barras são só letras:
+
+    console.log("https://exemplo.com");   // https://exemplo.com
+
+Um bom comentário conta o porquê. O que a linha faz, ela mesma já diz.
+
+Também serve para desligar uma linha por um tempo, sem apagá-la. Muitos
+editores fazem isso com Ctrl + /.
+
+Onde se erra: pôr um /* */ dentro de outro. O primeiro */ fecha tudo, e o
+resto volta a ser código. Para desligar um pedaço grande, prefira as duas
+barras em cada linha.

@@ -1,0 +1,25 @@
+Dado ou ação
+
+Um texto tem dados, que você lê, e métodos, que você chama. Os parênteses
+dizem "faça". O tamanho não é algo a fazer: já está lá.
+
+    "praia".length          // 5
+    "praia".toUpperCase()   // "PRAIA"
+    "".length               // 0
+
+"is not a function" quer dizer exatamente isso: você pôs parênteses em algo
+que não é uma função. No caso, em um número.
+
+O contrário não dá erro, e engana mais. Sem os parênteses, você tem a
+função, e não o resultado dela:
+
+    typeof "praia".toUpperCase   // "function"
+
+O length conta de um jeito interno do JavaScript, em que alguns símbolos
+valem por dois. Um emoji sozinho costuma dar 2:
+
+    "🐶".length   // 2
+
+Onde se erra: não lembrar qual leva parênteses. A pergunta que ajuda é: isto
+calcula algo novo ou só informa? O editor também mostra a diferença ao
+completar o nome.

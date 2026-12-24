@@ -1,0 +1,22 @@
+Escolher um valor
+
+O if escolhe o que fazer. O operador ? escolhe um valor, e por isso cabe
+onde um if não cabe: no meio de um texto, de uma conta ou de uma chamada.
+
+    const n = 1;
+    `${n} ${n === 1 ? "item" : "itens"}`   // "1 item"
+
+Ele também deixa usar const quando o valor depende de uma condição. Com um
+if, seria preciso criar um let vazio antes.
+
+    const frete = n > 3 ? 0 : 15;
+    frete   // 15
+
+Leia o ? como "então" e os dois pontos como "senão". Só o lado escolhido é
+calculado.
+
+Muita gente o chama de ternário, por ser o único operador com três partes.
+
+Onde se erra: pôr um dentro do outro. Com três ou mais opções, o leitor se
+perde, e o if volta a ser a melhor escolha. E, se nenhum dos lados serve
+como valor, só faz alguma coisa, também era caso de if.

@@ -1,0 +1,25 @@
+Vazio ou só pequeno
+
+Durante muito tempo, o || foi o jeito de dar um valor reserva, e você ainda
+vai vê-lo assim. O problema é que ele joga fora valores bons, só porque
+contam como falsos:
+
+    "" || "sem nome"    // "sem nome"
+    false || true       // true
+
+Se alguém escolheu deixar o nome vazio, ou desligar uma opção, a escolha se
+perde.
+
+O ?? chegou em 2020 para isso. Ele faz uma pergunta mais precisa: aqui há
+algum valor?
+
+    "" ?? "sem nome"          // ""
+    undefined ?? "sem nome"   // "sem nome"
+
+Misturar os dois na mesma conta é proibido sem parênteses, para ninguém ter
+que adivinhar a ordem:
+
+    1 || 2 ?? 3   // SyntaxError
+
+Onde se erra: não testar com 0, com "" e com false. São justamente os
+valores em que os dois discordam, e os últimos em que se pensa.

@@ -1,0 +1,26 @@
+Escrever não é rodar
+
+Uma função guarda instruções para depois. Ao passar por ela, o JavaScript só
+anota que ela existe. Quem faz rodar são os parênteses, na chamada.
+
+    avisar();
+    avisar();
+
+    function avisar() {
+      console.log("Vai chover");
+    }
+
+    // Vai chover
+    // Vai chover
+
+Repare que a chamada veio antes. As funções criadas com a palavra function
+ficam prontas assim que o arquivo é lido, e podem ser usadas em qualquer
+ponto dele.
+
+Elas servem para não repetir código e, mais ainda, para dar nome a um pedaço
+dele. avisar() diz o que acontece, sem que ninguém precise ler como.
+
+O costume é usar um verbo no nome: calcular, buscar, mostrar.
+
+Onde se erra: esquecer os parênteses. Escrever só avisar é citar a função,
+sem chamá-la. Não dá erro, e não acontece nada.

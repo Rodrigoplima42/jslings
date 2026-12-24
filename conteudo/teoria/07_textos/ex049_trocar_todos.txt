@@ -1,0 +1,24 @@
+Uma vez ou todas
+
+Por muito tempo, só havia o replace, que para na primeira troca. Para trocar
+todas, era preciso uma expressão regular, um texto que descreve um padrão. O
+replaceAll só chegou em 2021, e você ainda vai encontrar o jeito antigo:
+
+    "a-b-c".replace("-", "+")    // "a+b-c"
+    "a-b-c".replace(/-/g, "+")   // "a+b+c"
+
+O g depois da barra quer dizer global, ou seja, todas.
+
+Trocar por um texto vazio é um jeito de apagar:
+
+    "1 000 000".replaceAll(" ", "")   // "1000000"
+
+Maiúsculas e minúsculas contam:
+
+    "Sol e sol".replaceAll("sol", "mar")   // "Sol e mar"
+
+Os dois devolvem um texto novo, como tudo o que mexe em textos.
+
+Onde se erra: testar com um caso em que o trecho só aparece uma vez. Os dois
+dão o mesmo resultado, e a diferença só vai surgir com o texto de um
+usuário.

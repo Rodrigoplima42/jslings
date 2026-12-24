@@ -1,0 +1,25 @@
+Vazio não é ausente
+
+Um campo com undefined é uma gaveta vazia. Um campo que não existe é um
+móvel sem a gaveta. Lendo o valor, os dois parecem iguais. Contando as
+gavetas, não.
+
+    const movel = { a: 1, b: undefined };
+    movel.b                     // undefined
+    movel.c                     // undefined
+    "b" in movel                // true
+    "c" in movel                // false
+    Object.keys(movel).length   // 2
+
+Muitas vezes é melhor não mexer no original e criar outro sem o campo. Os
+três pontos também juntam o que sobra:
+
+    const { apelido, ...resto } = { nome: "Ana", apelido: "Nina" };
+    resto   // { nome: "Ana" }
+
+Onde se erra: usar o delete em uma lista. Ele esvazia a posição, mas o
+tamanho não muda e fica um buraco. Em listas, quem tira é o splice.
+
+    const v = [1, 2, 3];
+    delete v[1];
+    v.length   // 3

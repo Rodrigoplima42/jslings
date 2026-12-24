@@ -1,0 +1,24 @@
+Um sim ou não para tudo
+
+O if converte a condição em true ou false. A função Boolean faz a mesma
+conversão, e serve para tirar a dúvida:
+
+    Boolean("")      // false
+    Boolean("0")     // true
+    Boolean(0)       // false
+    Boolean({})      // true
+
+Um texto com qualquer coisa dentro é verdadeiro, até "0" e "false". Listas e
+objetos são verdadeiros sempre, porque a pergunta é "existe algo aqui?", e
+uma caixa vazia existe.
+
+Isso é útil para saber se um nome foi preenchido: if (nome) já deixa de fora
+o texto vazio, o null e o undefined.
+
+Para um objeto, conte os nomes dos campos:
+
+    Object.keys({}).length   // 0
+
+Onde se erra: usar if (quantidade) para saber se há um número ali. Se a
+quantidade for 0, a resposta é não, e um valor perfeitamente bom é tratado
+como se faltasse.

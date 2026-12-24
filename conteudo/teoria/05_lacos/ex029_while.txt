@@ -1,0 +1,24 @@
+Até quando for preciso
+
+O while serve quando não se sabe quantas voltas serão. Quantas vezes é
+preciso dobrar uma folha para passar de mil camadas?
+
+    let camadas = 1;
+    let dobras = 0;
+    while (camadas < 1000) {
+      camadas *= 2;
+      dobras++;
+    }
+    dobras   // 10
+
+Todo while tem três peças: o valor de antes, a condição e a linha que
+aproxima do fim. No for, as três ficam juntas em cima. Aqui a última fica
+solta no bloco, e é fácil esquecê-la.
+
+Em um navegador, um laço sem fim trava a página. No terminal, Ctrl + C
+encerra o programa.
+
+Há também o do while, que roda o bloco uma vez antes de perguntar.
+
+Onde se erra: mudar outra variável, e não a que está na condição. Leia a
+condição e pergunte: o que, dentro do bloco, faz isto ficar falso um dia?

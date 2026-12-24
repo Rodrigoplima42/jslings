@@ -9,8 +9,8 @@ snakelings, do crablings e do typelings.
 
 > [!IMPORTANT]
 > - **Tudo aqui foi gerado por IA:** o código, os exercícios, as soluções, as
->   dicas, a logo e este texto, com o Claude Code, da Anthropic. Pode haver
->   erros.
+>   dicas, a teoria, a logo e este texto, com o Claude Code, da Anthropic. Pode
+>   haver erros.
 > - **Só funciona em Linux.**
 > - **Inspirado no [rustlings](https://github.com/rust-lang/rustlings)**, os
 >   exercícios de Rust que deram origem à ideia. Este projeto não é oficial nem
@@ -36,6 +36,7 @@ progresso ficam só no seu computador: o git ignora os dois.
 | Tecla | O que faz |
 |-------|-----------|
 | `d` | **Dica.** Explica em português o erro atual e mostra uma dica. Aperte de novo para a próxima, cada vez mais direta |
+| `e` | **Teoria.** Explica o que está por trás do exercício, com outro exemplo e os enganos mais comuns. Aperte de novo para voltar |
 | `n` | Vai para o próximo, depois que o exercício passa |
 | `p` | Pula o exercício e deixa para depois |
 | `l` | Mostra o progresso e permite ir para qualquer exercício |
@@ -43,8 +44,8 @@ progresso ficam só no seu computador: o git ignora os dois.
 | `t` | Reseta tudo: devolve todos os exercícios ao original e zera o progresso (pede para digitar `sim`) |
 | `s` | Sai. O progresso fica salvo |
 
-Também há comandos avulsos, como `./jslings rodar 12` e
-`./jslings dica 12`. Veja todos com `./jslings ajuda`.
+Também há comandos avulsos, como `./jslings rodar 12`, `./jslings dica 12` e
+`./jslings teoria 12`. Veja todos com `./jslings ajuda`.
 
 Abra no editor a pasta `jslings`, e não um arquivo solto: é assim que ele
 encontra o `teste.js`. Para rodar um exercício sem o jslings:
@@ -80,9 +81,12 @@ node exercicios/02_variaveis/ex006_let.js
   `exercicios/`, e só o que ainda não existe lá é copiado.
 - `conteudo/solucoes`: uma solução para cada exercício.
 - `conteudo/dicas`: as dicas, da mais leve à mais direta, separadas por `~`.
+- `conteudo/teoria`: a teoria de cada exercício. A primeira linha é o título, e as
+  linhas recuadas com 4 espaços são código.
 - `teste.js`: a verificação que os exercícios usam.
 - `src/vigia.js`: roda o exercício e anota o erro que o derrubou.
 - `src/explicador.js`: a explicação de cada erro.
+- `src/realce.js`: as cores dos exemplos de código da teoria.
 - `logo.svg` e `icone.svg`: a logo, com e sem o nome.
 
 A ordem é a do nome dos arquivos. No cabeçalho de um exercício, o bloco
@@ -91,7 +95,8 @@ A ordem é a do nome dos arquivos. No cabeçalho de um exercício, o bloco
 
 Depois de mudar algo, rode `./jslings validar`, ou
 `./jslings validar 12 13` para conferir só alguns: ele confere se todo
-original falha, se toda solução passa e se todo erro tem explicação.
+original falha, se toda solução passa, se todo erro tem explicação e se nenhuma
+teoria está faltando.
 
 ## Licença
 

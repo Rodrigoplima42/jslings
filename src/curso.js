@@ -4,12 +4,13 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { basename, dirname, extname, join } from "node:path";
 
 /**
- * O original, a solução e as dicas ficam em conteudo/ e nunca mudam; o aluno edita a cópia que está em
- * exercicios/.
+ * O original, a solução, as dicas e a teoria ficam em conteudo/ e nunca mudam; o aluno edita a cópia que
+ * está em exercicios/.
  */
 class Exercicio {
   #fonte;
   #dicas;
+  #teoria;
 
   constructor(raiz, topico, nomeDoArquivo) {
     this.topico = topico; // 06_funcoes
@@ -19,6 +20,7 @@ class Exercicio {
     this.original = join(raiz, "conteudo/originais", topico, nomeDoArquivo);
     this.solucao = join(raiz, "conteudo/solucoes", topico, nomeDoArquivo);
     this.#dicas = join(raiz, "conteudo/dicas", topico, `${this.nome}.txt`);
+    this.#teoria = join(raiz, "conteudo/teoria", topico, `${this.nome}.txt`);
     this.#fonte = readFileSync(this.original, "utf8");
     // A primeira linha é sempre "// Exercício 34: Título".
     this.titulo = this.#fonte.split("\n", 1)[0].replace(/^.*?:/, "").trim();
@@ -27,6 +29,11 @@ class Exercicio {
   /** Da mais leve para a mais direta. No arquivo, são separadas por uma linha com "~". */
   get dicas() {
     return existsSync(this.#dicas) ? readFileSync(this.#dicas, "utf8").trim().split("\n~\n") : [];
+  }
+
+  /** O que está por trás do exercício. A primeira linha é o título. Vazio se não houver. */
+  get teoria() {
+    return existsSync(this.#teoria) ? readFileSync(this.#teoria, "utf8").trim() : "";
   }
 
   /** O que o programa recebe como se fosse digitado. */

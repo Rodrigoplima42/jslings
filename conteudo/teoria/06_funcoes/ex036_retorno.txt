@@ -1,0 +1,29 @@
+Mostrar não é devolver
+
+O console.log põe algo na tela, para uma pessoa ver. O return entrega um
+valor ao programa, que pode guardá-lo ou usá-lo em outra conta. Uma função
+pode fazer as duas coisas, ou nenhuma.
+
+    function mostrarSoma(a, b) {
+      console.log(a + b);
+    }
+
+    const r = mostrarSoma(2, 3);   // 5
+    r                              // undefined
+
+O 5 apareceu na tela, e o programa ficou sem nada.
+
+O return também encerra a função. O que vem depois dele não roda.
+
+Há uma armadilha. Se o valor fica na linha de baixo, o JavaScript completa
+um ponto e vírgula logo depois do return:
+
+    function soma(a, b) {
+      return
+      a + b;
+    }
+
+    soma(2, 3)   // undefined
+
+Onde se erra: fazer a conta e achar que isso basta. Uma conta solta em uma
+linha é calculada e jogada fora, sem nenhum aviso.

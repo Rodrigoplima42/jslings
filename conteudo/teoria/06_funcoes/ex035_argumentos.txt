@@ -1,0 +1,23 @@
+A chamada que ninguém confere
+
+Os valores entram nos parâmetros pela ordem, e só pela ordem. Os nomes não
+contam. Se vier de menos, o que falta fica undefined. Se vier de mais, o que
+sobra é ignorado.
+
+    function juntar(a, b) {
+      return `${a} e ${b}`;
+    }
+
+    juntar("sol", "mar", "céu")   // "sol e mar"
+    juntar("sol")                 // "sol e undefined"
+
+Outras linguagens recusariam as duas chamadas. O JavaScript confia em você.
+
+Quando há muitos valores, uma saída é receber um objeto. Aí cada um vai com
+o próprio nome, e a ordem deixa de importar. Isso vem mais adiante.
+
+O TypeScript, que é o JavaScript com tipos, confere tudo isso antes de
+rodar.
+
+Onde se erra: procurar o defeito dentro da função. Se ela dá NaN ou mostra
+undefined, veja primeiro como foi chamada. Muitas vezes o corpo está certo.

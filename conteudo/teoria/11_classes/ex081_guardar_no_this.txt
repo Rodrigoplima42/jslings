@@ -1,0 +1,27 @@
+O que fica e o que some
+
+Os parâmetros são variáveis da função, e somem com ela. O this é o objeto
+que sai pela porta. Só vai junto o que você puser nele.
+
+Guardar um parâmetro nele mesmo não faz nada, e o JavaScript não avisa.
+
+Um campo também pode ser declarado direto na classe, com um valor de começo.
+É bom para o que não depende de quem cria:
+
+    class Lampada {
+      acesa = false;
+
+      constructor(cor) {
+        this.cor = cor;
+      }
+    }
+
+    const l = new Lampada("azul");
+    l.acesa   // false
+    l.cor     // "azul"
+
+Quem lê o alto da classe já sabe que campos ela tem.
+
+Onde se erra: guardar metade. Os primeiros campos ficam certos, um deles sai
+undefined, e o problema só aparece quando alguém o usa em uma conta. Confira
+se cada parâmetro foi parar no objeto.

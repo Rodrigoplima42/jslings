@@ -1,0 +1,25 @@
+Um dicionário de verdade
+
+Um objeto foi feito para uma ficha com campos conhecidos. Um Map foi feito
+para muitas chaves, que vão e vêm. Ele sabe o próprio tamanho, guarda a
+ordem e aceita qualquer coisa como chave:
+
+    const m = new Map([["a", 1], [2, "dois"]]);
+    m.size      // 2
+    m.has("a")  // true
+    m.get(2)    // "dois"
+    m.get("2")  // undefined
+
+A chave 2 e a chave "2" são diferentes. Em um objeto, as duas virariam texto
+e seriam a mesma.
+
+Um objeto também já nasce com alguns nomes que você não pôs, e um dia eles
+se confundem com os seus:
+
+    "constructor" in {}   // true
+
+O Map pode ser percorrido direto com for...of, em pares.
+
+Onde se erra: usar colchetes. Todo Map também é um objeto, então a linha
+funciona, e o valor vai parar em um campo do lado de fora. O get não o
+encontra, e o size continua 0.

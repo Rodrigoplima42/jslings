@@ -1,0 +1,26 @@
+Duas formas de seta
+
+Depois da seta pode vir um valor ou um bloco. Um valor é devolvido sozinho.
+Um bloco é o corpo de uma função comum, e nele ninguém devolve nada por
+você.
+
+O bloco serve quando há mais de um passo:
+
+    const media = (a, b) => {
+      const soma = a + b;
+      return soma / 2;
+    };
+
+    media(4, 8)   // 6
+
+Se só há uma conta, a forma sem chaves faz o mesmo:
+
+    const metade = (n) => n / 2;
+    metade(8)   // 4
+
+O defeito típico aparece ao crescer. A função tinha uma linha, precisou de
+mais uma, ganhou chaves, e o return ficou esquecido.
+
+Onde se erra: ver undefined e desconfiar da conta. Uma função que devolve
+undefined quase sempre fez tudo certo e não entregou. Olhe primeiro se há
+chaves e, se houver, procure o return.

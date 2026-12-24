@@ -1,0 +1,22 @@
+Enquanto a pessoa digita
+
+Uma pessoa leva segundos para responder. Para o computador, é uma
+eternidade. Em vez de ficar parado, o JavaScript entrega na hora uma
+promessa, um vale para trocar pela resposta quando ela chegar.
+
+O await faz a troca: espera e devolve o valor de verdade. Sem ele, você fica
+com o vale na mão. Dentro de um texto, ele aparece assim:
+
+    `Oi, ${Promise.resolve("Rita")}`   // "Oi, [object Promise]"
+
+Sempre que vir [object Promise] na tela, procure onde faltou esperar. As
+promessas têm um capítulo só delas mais adiante.
+
+O que vem do teclado é sempre texto, mesmo que a pessoa digite um número:
+
+    typeof "42"          // "string"
+    Number("42") + 1     // 43
+
+Onde se erra: esquecer o close no fim. O leitor continua à espera de mais
+linhas, e um programa rodado à mão no terminal fica aberto, sem dizer por
+quê.

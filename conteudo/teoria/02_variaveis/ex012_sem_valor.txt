@@ -1,0 +1,21 @@
+Dois jeitos de não ter nada
+
+undefined é o que o JavaScript põe onde ninguém pôs nada: uma variável sem
+valor, um campo que não existe. null também quer dizer vazio, mas é escrito
+por uma pessoa, de propósito.
+
+    let a;
+    a           // undefined
+    a + 1       // NaN
+    null + 1    // 1
+
+Em uma conta, undefined vira NaN, "não é um número". Já o null vira 0.
+Nenhum dos dois dá erro.
+
+Muitas linguagens parariam ali. O JavaScript foi feito para páginas, e a
+ideia era que um problema pequeno não derrubasse a página inteira. O preço é
+que os enganos passam em silêncio.
+
+Onde se erra: procurar o defeito onde o NaN apareceu. Ele se espalha: tudo o
+que passa por ele vira NaN também. Volte pelo caminho, mostrando cada
+variável, até achar a primeira que estava vazia.

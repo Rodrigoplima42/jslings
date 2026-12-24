@@ -1,0 +1,20 @@
+A espera sobe
+
+O await parte uma função em duas: o que vem antes e o que vem depois da
+espera. Quem chamou não pode receber o valor na hora, porque ele ainda não
+existe. Recebe uma promessa, e o async avisa isso já na primeira linha.
+
+    const somarUm = async (n) => n + 1;
+    somarUm(1)         // Promise { 2 }
+    await somarUm(1)   // 2
+
+Por isso a espera sobe. Quem chama uma função async também precisa esperar,
+e vira async, até chegar ao alto do programa. Ali, em um módulo, o await
+pode ser usado solto.
+
+O async não torna nada mais rápido, nem põe o código para rodar em outro
+lugar. Uma conta demorada continua travando tudo.
+
+Onde se erra: na função de dentro. Se há um map com uma seta no meio, é a
+seta que precisa do async, e não só a função em volta. A regra vale para a
+função mais próxima do await.

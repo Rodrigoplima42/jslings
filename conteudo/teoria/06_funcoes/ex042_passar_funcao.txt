@@ -1,0 +1,24 @@
+Emprestar a receita
+
+Passar uma função é entregar a receita. Chamá-la é entregar o bolo pronto.
+Quem precisa preparar mais tarde, ou várias vezes, quer a receita.
+
+    const dobro = (n) => n * 2;
+    const aplicar = (f, n) => f(n);
+    aplicar(dobro, 5)   // 10
+    typeof dobro        // "function"
+    typeof dobro(5)     // "number"
+
+O JavaScript vive disso. "Quando clicarem no botão, faça isto", "daqui a um
+segundo, faça aquilo": o isto e o aquilo são funções passadas adiante. Em
+inglês se chamam callbacks.
+
+E se a função precisa de um valor? Embrulhe a chamada em outra, que ainda
+não rodou:
+
+    const depois = () => dobro(21);
+    depois()   // 42
+
+Onde se erra: ler "is not a function" e olhar para quem reclamou. Quem errou
+foi quem chamou, passando o resultado no lugar da função. Se ela não devolve
+nada, o que chegou foi undefined.

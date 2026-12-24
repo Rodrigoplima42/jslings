@@ -1,0 +1,30 @@
+O método que saiu de casa
+
+Tirar um método do objeto é como arrancar uma página de um livro. A função é
+a mesma, mas ela já não sabe de quem é.
+
+    const relogio = {
+      hora: 5,
+      ler() {
+        return this.hora;
+      },
+    };
+
+    const ler = relogio.ler;
+    relogio.ler()   // 5
+    ler()           // TypeError
+
+A segunda chamada não tem nada antes do ponto. Nem ponto há. O this fica
+undefined.
+
+Além de embrulhar em uma função com seta, dá para prender o this com o bind,
+que cria outra função:
+
+    const presa = relogio.ler.bind(relogio);
+    presa()   // 5
+
+Isso aparece muito em páginas, ao passar um método para o clique de um
+botão. Quem chama é o navegador, sem o seu objeto.
+
+Onde se erra: olhar para a classe. Ela está certa. O problema está na linha
+em que o método foi passado adiante sem o dono.

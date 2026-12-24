@@ -1,0 +1,20 @@
+Uma peneira
+
+A função que você passa ao filter é uma pergunta. Quem recebe sim fica, quem
+recebe não sai. Os itens que ficam são os mesmos, sem nenhuma mudança.
+
+    [5, 8, 11].filter((n) => n % 2 === 0)     // [8]
+    ["", "oi", null].filter(Boolean)          // ["oi"]
+    [5, 8].filter((n) => n > 100)             // []
+
+Se ninguém passa, vem uma lista vazia, e nunca undefined.
+
+A resposta não precisa ser exatamente true. Vale a regra do if, e é por isso
+que o Boolean, no segundo exemplo, joga fora tudo o que é vazio.
+
+É também um jeito comum de tirar um item sem mexer na lista original: fique
+com todos os que forem diferentes dele.
+
+Onde se erra: trocar o filter pelo map. Com o map, a resposta de cada
+pergunta é guardada no lugar do item. Se a lista sair cheia de true e false,
+foi isso.

@@ -1,0 +1,24 @@
+O último a falar
+
+Os três pontos copiam os campos, um por um, da esquerda para a direita. Se o
+mesmo nome aparece duas vezes, o que vem depois escreve por cima.
+
+    const base = { x: 1, y: 1 };
+    const novo = { y: 2, z: 2 };
+    const junto = { ...base, ...novo };
+    junto   // { x: 1, y: 2, z: 2 }
+    base    // { x: 1, y: 1 }
+
+É um jeito muito usado de mudar sem estragar: em vez de alterar o objeto,
+cria-se outro, com a diferença. Quem ainda usa o antigo não é surpreendido.
+
+A cópia é rasa. Se um campo guarda uma lista, as duas versões dividem a
+mesma:
+
+    const a = { itens: [] };
+    const b = { ...a };
+    b.itens.push("café");
+    a.itens   // ["café"]
+
+Onde se erra: na ordem. Leia como uma pilha de camadas de tinta: a última
+cobre as outras. O que é padrão vai primeiro, e o que é escolha vai no fim.

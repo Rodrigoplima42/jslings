@@ -1,0 +1,24 @@
+Vírgulas separam
+
+Em uma chamada, cada vírgula separa um valor do próximo. A função recebe
+todos, na ordem, e decide o que fazer com eles. O console.log mostra um ao
+lado do outro.
+
+    console.log("total:", 3 * 4, "reais");   // total: 12 reais
+
+Antes de chamar, o JavaScript calcula cada valor. O console.log não viu a
+conta, só o 12.
+
+Ele aceita qualquer coisa, e mostra listas e objetos de um jeito fácil de
+ler:
+
+    console.log("notas", [7, 9]);   // notas [ 7, 9 ]
+
+Por isso é a ferramenta mais usada para descobrir o que há de errado em um
+programa: basta mostrar uma variável no meio do caminho.
+
+Sem nada entre os parênteses, ele só pula uma linha.
+
+Onde se erra: pôr a vírgula do lado de dentro das aspas. Ali ela é parte do
+texto e não separa nada. Entre dois valores, ela precisa ficar do lado de
+fora.

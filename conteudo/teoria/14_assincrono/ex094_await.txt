@@ -1,0 +1,24 @@
+Uma mesa só na cozinha
+
+O JavaScript faz uma coisa de cada vez. Se ele ficasse parado à espera de um
+arquivo, nada mais andaria. Então ele pede, recebe uma promessa e vai cuidar
+de outra coisa.
+
+O await põe a função em pausa até a promessa se cumprir. Só ela para: o
+resto do programa pode andar.
+
+    const p = Promise.resolve(5);
+    p + 1           // "[object Promise]1"
+    (await p) + 1   // 6
+
+Uma função com async sempre devolve uma promessa, mesmo que o return tenha
+um número comum.
+
+Uma promessa tem três estados: à espera, cumprida com um valor ou falhada
+com um erro. Depois de decidida, não muda mais.
+
+Onde se erra: esquecer o await e não ver erro nenhum. Uma promessa é um
+objeto, e conta como verdadeira. Um if com ela entra sempre:
+
+    const permitido = async () => false;
+    permitido() ? "entra" : "sai"   // "entra"

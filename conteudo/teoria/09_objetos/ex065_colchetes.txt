@@ -1,0 +1,30 @@
+Nome fixo ou nome guardado
+
+Depois do ponto vem um nome, escrito ali mesmo. Dentro dos colchetes vem uma
+conta, e o resultado dela é o nome.
+
+    const agenda = { ana: 10 };
+    const quem = "ana";
+    agenda.quem       // undefined
+    agenda["ana"]     // 10
+    agenda["a" + "na"]   // 10
+
+O primeiro procurou um campo chamado quem, com essas letras.
+
+Com colchetes dá para usar um objeto como tabela. Este conta as letras de
+uma palavra:
+
+    const vezes = {};
+    for (const letra of "arara") {
+      vezes[letra] = (vezes[letra] ?? 0) + 1;
+    }
+    vezes   // { a: 3, r: 2 }
+
+Eles também servem para nomes que o ponto não aceita, com espaço ou hífen. E
+funcionam ao criar:
+
+    const mes = "maio";
+    const dias = { [mes]: 31 };
+    dias.maio   // 31
+
+Onde se erra: pôr aspas em volta da variável. Aí volta a ser um nome fixo.

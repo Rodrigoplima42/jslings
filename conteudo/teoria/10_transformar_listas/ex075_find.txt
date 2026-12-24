@@ -1,0 +1,20 @@
+O primeiro que servir
+
+O find para assim que acha, e devolve o próprio item. O filter olha todos, e
+devolve uma lista, mesmo que só um passe.
+
+    const v = [5, 12, 8, 130];
+    v.find((n) => n > 10)        // 12
+    v.filter((n) => n > 10)      // [12, 130]
+    v.findIndex((n) => n > 10)   // 1
+    v.findLast((n) => n > 10)    // 130
+
+Uma lista com um item não é o item. É uma caixa com ele dentro, e a caixa
+não tem os campos dele.
+
+Quando o que você tem é o valor inteiro, o includes ou o indexOf bastam. O
+find é para procurar por uma parte, como o nome de uma pessoa.
+
+Onde se erra: esquecer que ele pode não achar. A resposta é undefined, e ler
+um campo dela derruba o programa. Se isso pode acontecer, confira antes, ou
+use o ?. e decida o que fazer com a falta.

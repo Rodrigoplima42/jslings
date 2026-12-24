@@ -1,0 +1,26 @@
+O sinal vem antes
+
+Nos atalhos, a conta vem primeiro e o = depois. Funciona com todas, até com
+o resto, e também com textos:
+
+    let n = 10;
+    n *= 3;
+    n %= 7;
+    n   // 2
+
+    let frase = "bom";
+    frase += " dia";
+    frase   // "bom dia"
+
+Para somar ou tirar 1, há dois ainda mais curtos: n++ e n--.
+
+Na ordem trocada, o JavaScript entende outra coisa, que também é válida. Um
+sinal de menos grudado em um número faz dele um número negativo. Então y =-
+5 é y = -5, e o valor antigo se perde.
+
+Nenhum erro aparece, porque não há nada de errado para o JavaScript. Só o
+resultado denuncia.
+
+Onde se erra: escrever tudo grudado. Com um espaço antes e outro depois, o
+engano salta aos olhos. Muitos editores arrumam os espaços quando você
+salva.

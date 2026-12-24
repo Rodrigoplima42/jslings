@@ -1,0 +1,35 @@
+Valores ou chaves
+
+O of entrega os valores. O in entrega os nomes dos campos e foi feito para
+objetos. Em uma lista, os "campos" são as posições, e elas vêm como texto:
+
+    for (const i in ["a", "b"]) {
+      console.log(i + 1);
+    }
+
+    // 01
+    // 11
+
+O + juntou, em vez de somar.
+
+O of funciona com tudo o que pode ser percorrido, inclusive um texto:
+
+    for (const letra of "sol") {
+      console.log(letra);
+    }
+
+    // s
+    // o
+    // l
+
+Precisa da posição e do valor? O entries dá os dois de uma vez:
+
+    for (const [i, cor] of ["azul", "rosa"].entries()) {
+      console.log(i, cor);
+    }
+
+    // 0 azul
+    // 1 rosa
+
+Onde se erra: decorar qual é qual. Ajuda pensar que of, em inglês, é "de":
+cada nome da lista.

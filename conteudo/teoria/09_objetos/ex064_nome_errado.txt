@@ -1,0 +1,25 @@
+Uma letra trocada
+
+Um objeto aceita qualquer nome, tanto para ler quanto para escrever. Ele não
+sabe quais campos você queria que existissem.
+
+    const pessoa = { nome: "Ana" };
+    pessoa.nmoe           // undefined
+    pessoa.nmoe = "Bia";
+    pessoa.nome           // "Ana"
+    Object.keys(pessoa)   // ["nome", "nmoe"]
+
+Escrever é pior que ler: o campo errado é criado, e o certo continua com o
+valor antigo.
+
+Um acento também faz outro nome. É um bom motivo para evitá-los em nomes de
+campos, ainda que o JavaScript os aceite.
+
+Nas contas, o undefined vira NaN, e isso pelo menos chama a atenção. Em um
+texto, ele aparece como a palavra undefined.
+
+O TypeScript foi criado em grande parte por causa disto: ele sabe que campos
+existem e avisa antes de rodar.
+
+Onde se erra: digitar o nome de memória. Deixe o editor completar depois do
+ponto. Se ele não sugerir o campo, desconfie.

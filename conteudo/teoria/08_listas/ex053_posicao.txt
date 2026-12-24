@@ -1,0 +1,27 @@
+Fora da lista
+
+O JavaScript não trata uma posição que não existe como erro. Ele responde
+undefined, e o problema aparece mais tarde, quando alguém tenta usar o
+valor.
+
+    const v = ["a", "b", "c"];
+    v[7]              // undefined
+    v[-1]             // undefined
+    v[v.length - 1]   // "c"
+
+Escrever fora da lista também é aceito, e ela cresce para caber, com buracos
+no meio:
+
+    const w = [1];
+    w[3] = 4;
+    w.length   // 4
+    w[1]       // undefined
+
+Isso quase nunca é o que se quer. Para acrescentar, use o push.
+
+Em uma lista vazia não há último item. Tanto os colchetes quanto o at dão
+undefined, e o seu código precisa contar com isso.
+
+Onde se erra: confundir a quantidade com a última posição. Uma lista de 3
+itens vai até a posição 2. O número que você vê no length nunca é uma
+posição válida.

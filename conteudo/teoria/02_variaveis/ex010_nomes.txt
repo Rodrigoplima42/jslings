@@ -1,0 +1,24 @@
+O que pode ser um nome
+
+Se um nome pudesse começar com número, o JavaScript não saberia onde acaba o
+número e onde começa o nome. Em 2e3, por exemplo, ele lê 2000.
+
+    2e3   // 2000
+
+O hífen também não vale, porque é lido como uma conta de menos:
+
+    const meu-nome = "Ana";   // SyntaxError
+
+Letras com acento são aceitas, mas a maioria evita, para não errar ao
+digitar em outro teclado. Palavras da linguagem, como class, new e return,
+não podem ser nomes.
+
+O costume de juntar palavras com maiúsculas se chama camelCase, por causa
+das corcovas do camelo.
+
+    const precoTotal = 40;
+    const $ = 2;
+    precoTotal + $   // 42
+
+Onde se erra: economizar letras. Um x ou um tmp são rápidos de escrever e
+lentos de entender um mês depois. Um bom nome dispensa comentário.

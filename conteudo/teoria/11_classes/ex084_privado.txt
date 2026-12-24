@@ -1,0 +1,29 @@
+Uma porta trancada
+
+Se qualquer um pode mudar um dado, qualquer um pode estragá-lo. Com #, só o
+código da classe mexe nele, e ela decide as regras.
+
+    class Senha {
+      #valor;
+      constructor(valor) {
+        this.#valor = valor;
+      }
+      confere(tentativa) {
+        return tentativa === this.#valor;
+      }
+    }
+
+    const s = new Senha("abc");
+    s.confere("abc")   // true
+    s.valor            // undefined
+    Object.keys(s)     // []
+
+O campo nem aparece na lista. E escrever s.#valor fora da classe é um erro
+de escrita: o programa não começa.
+
+Em código antigo há outro costume, um _ no começo do nome. É só um pedido de
+educação, porque nada impede o acesso.
+
+Onde se erra: chamar um get com parênteses. Ele se usa como um campo, sem
+eles. E, se não houver um set com o mesmo nome, tentar guardar algo nele
+derruba o programa.

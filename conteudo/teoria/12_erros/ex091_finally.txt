@@ -1,0 +1,37 @@
+Na saída, sempre
+
+Há muitos jeitos de sair de um try: chegar ao fim, dar return, lançar um
+erro. O finally roda em todos, logo antes de a função entregar a resposta.
+
+    function usar() {
+      try {
+        console.log("usa");
+        return "fim";
+      } finally {
+        console.log("fecha");
+      }
+    }
+
+    console.log(usar());
+
+    // usa
+    // fecha
+    // fim
+
+O valor do return já estava decidido, mas esperou a limpeza.
+
+Um try pode ter catch, finally ou os dois. Com finally e sem catch, o erro
+não é tratado: a limpeza roda, e ele continua subindo.
+
+Onde se erra: dar return dentro do finally. Ele passa por cima do outro e
+engole até um erro que estivesse subindo:
+
+    function f() {
+      try {
+        return 1;
+      } finally {
+        return 2;
+      }
+    }
+
+    f()   // 2

@@ -1,0 +1,24 @@
+Quebrar e colar
+
+O split procura o separador, corta ali e o joga fora. O join põe um novo
+entre os pedaços. Juntos, eles trocam um separador por outro ou desmontam
+uma linha de dados.
+
+    "a,b,,c".split(",")    // ["a", "b", "", "c"]
+    "sol".split("")        // ["s", "o", "l"]
+    [1, 2, 3].join(" + ")  // "1 + 2 + 3"
+
+Repare no texto vazio do meio. Entre duas vírgulas seguidas há um pedaço, só
+que sem nada.
+
+O separador pode ter várias letras, e o join aceita um texto vazio, para
+colar tudo.
+
+Os pedaços são sempre textos. Se forem números, converta todos de uma vez:
+
+    "3 7".split(" ").map(Number)   // [3, 7]
+
+Onde se erra: cortar por algo que não aparece. O split não reclama, e
+devolve uma lista com um item só, o texto inteiro:
+
+    "bom dia".split(",")   // ["bom dia"]

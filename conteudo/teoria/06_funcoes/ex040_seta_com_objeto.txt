@@ -1,0 +1,25 @@
+Chaves com dois sentidos
+
+As chaves abrem um bloco ou um objeto, e o JavaScript decide pelo lugar.
+Logo depois de uma seta, ele sempre escolhe o bloco.
+
+O estranho é não dar erro. Dentro de um bloco, um nome seguido de dois
+pontos é uma etiqueta, um recurso antigo que quase ninguém usa. Então isto é
+um bloco com uma etiqueta e um valor solto:
+
+    const criar = () => { a: 1 };
+    criar()   // undefined
+
+Com dois campos, o disfarce cai, porque a vírgula não faz sentido ali:
+
+    const outro = () => { a: 1, b: 2 };   // SyntaxError
+
+Um atalho aparece muito nesse tipo de função. Se o campo e a variável têm o
+mesmo nome, basta escrever uma vez:
+
+    const x = 3, y = 4;
+    const ponto = { x, y };
+    ponto   // { x: 3, y: 4 }
+
+Onde se erra: contar com um erro para avisar. Com um campo só, a função roda
+e devolve undefined, em silêncio.

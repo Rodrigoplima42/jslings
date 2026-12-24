@@ -1,0 +1,23 @@
+Cortar entre as letras
+
+Pense nas posições como marcas entre as letras, e não em cima delas. O corte
+é feito em duas marcas, e você leva o que está no meio.
+
+    const s = "abacate";
+    s.slice(0, 3)   // "aba"
+    s.slice(3, 6)   // "cat"
+    s.slice(4)      // "ate"
+    s.slice(-3)     // "ate"
+
+Assim, o tamanho do pedaço é o fim menos o início. E dois cortes vizinhos se
+encaixam sem repetir nem perder letra: o 3 que fecha um abre o outro.
+
+Sem o segundo valor, ele vai até o final. Com um negativo, conta do fim.
+
+Pedir além do tamanho não é erro. Ele entrega o que houver.
+
+Existem ainda o substring e o substr, mais antigos e quase iguais. Fique com
+o slice, que também funciona em listas.
+
+Onde se erra: achar que o segundo número é a quantidade de letras. É a marca
+em que o corte termina. Se saiu uma letra a menos, foi isso.

@@ -1,0 +1,28 @@
+Herdar e completar
+
+A classe filha recebe os métodos da mãe e pode trocar os que quiser. O super
+é um caminho até a versão da mãe:
+
+    class Forma {
+      constructor(nome) {
+        this.nome = nome;
+      }
+      descrever() {
+        return `Sou ${this.nome}`;
+      }
+    }
+
+    class Bola extends Forma {
+      descrever() {
+        return super.descrever() + " e rolo";
+      }
+    }
+
+    new Bola("uma bola").descrever()   // "Sou uma bola e rolo"
+
+Sem um constructor próprio, a filha usa o da mãe, com os mesmos valores. Se
+escrever o seu, a mãe precisa preparar a parte dela primeiro.
+
+Onde se erra: herdar só para reaproveitar código. A frase tem que fazer
+sentido: uma bola é uma forma. Um carro não é um motor, ele tem um. Nesse
+caso, guarde o motor em um campo.

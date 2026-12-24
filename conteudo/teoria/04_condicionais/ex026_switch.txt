@@ -1,0 +1,27 @@
+Pular e seguir descendo
+
+O switch compara com ===, sem converter nada. Achado o caso, ele pula para
+aquela linha e continua dali. Os outros case no caminho são só placas:
+ninguém para nelas.
+
+Essa queda é útil quando vários valores têm a mesma resposta:
+
+    const letra = "e";
+    let tipo;
+    switch (letra) {
+      case "a": case "e": case "i": case "o": case "u":
+        tipo = "vogal";
+        break;
+      default:
+        tipo = "consoante";
+    }
+    tipo   // "vogal"
+
+Dentro de uma função, um return também serve para sair.
+
+Se a ideia é só trocar um valor por outro, um objeto costuma ser mais curto.
+Você verá como mais adiante.
+
+Onde se erra: comparar tipos diferentes. O texto "7" nunca entra em case 7,
+e o programa cai no default sem avisar. Isso acontece muito com o que foi
+digitado, que é sempre texto.

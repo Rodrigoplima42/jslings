@@ -1,0 +1,25 @@
+O que sobrevive à viagem
+
+Um objeto só existe na memória do programa. Para guardar ou enviar, ele
+precisa virar texto, e o JSON é o formato mais usado para isso, em quase
+todas as linguagens.
+
+    JSON.stringify({ a: 1, b: [2] })   // '{"a":1,"b":[2]}'
+    JSON.parse('{"a":1}')              // { a: 1 }
+    String({ a: 1 })                   // "[object Object]"
+
+O String não olha dentro do objeto. Por isso o conteúdo se perde.
+
+Nem tudo sobrevive. O que é undefined some, uma data vira texto, e um Map
+vira um objeto vazio:
+
+    JSON.stringify({ a: undefined })          // "{}"
+    JSON.stringify(new Map([["a", 1]]))       // "{}"
+
+O formato é mais rígido que o do JavaScript. As aspas são sempre duplas,
+inclusive nos nomes, e não há comentários.
+
+    JSON.parse("{ a: 1 }")   // SyntaxError
+
+Onde se erra: confiar no que foi lido. Um arquivo pode ter sido mexido à
+mão. O JSON.parse lança um erro, e cabe a um try cuidar dele.

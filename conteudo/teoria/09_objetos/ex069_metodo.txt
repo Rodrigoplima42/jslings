@@ -1,0 +1,24 @@
+O objeto antes do ponto
+
+Em uma função comum, o this é decidido na hora da chamada: é o que está
+antes do ponto. Uma função com seta não faz essa pergunta. Ela usa o this do
+lugar em que foi escrita e, no alto do arquivo, ele é undefined.
+
+Isso, que atrapalha em um lugar, ajuda em outro. Dentro de um método, uma
+seta continua enxergando o objeto:
+
+    const turma = {
+      sala: 3,
+      nomes: ["Ana", "Bia"],
+      listar() {
+        return this.nomes.map((nome) => `${nome}, sala ${this.sala}`);
+      },
+    };
+
+    turma.listar()   // ["Ana, sala 3", "Bia, sala 3"]
+
+A regra prática é esta: para o método, a forma curta. Para as funções
+pequenas dentro dele, a seta.
+
+Onde se erra: escrever o nome do objeto no lugar do this. Funciona, até o
+objeto ser copiado ou mudar de nome. Aí o método continua lendo o antigo.

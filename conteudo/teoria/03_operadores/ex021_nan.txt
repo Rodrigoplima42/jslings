@@ -1,0 +1,25 @@
+A resposta para uma conta sem resposta
+
+O JavaScript não para quando uma conta não faz sentido. Ele devolve NaN e
+segue. O nome engana, porque ele é do tipo number:
+
+    typeof NaN      // "number"
+    NaN + 1         // NaN
+    0 / 0           // NaN
+    NaN === NaN     // false
+
+Ele não é igual a si mesmo porque dois resultados sem sentido não são, por
+isso, o mesmo resultado. A regra vem de um padrão que vale para quase todas
+as linguagens.
+
+Existe também uma isNaN sozinha, mais antiga. Ela converte antes de
+perguntar, e responde sim para qualquer texto que não seja número:
+
+    isNaN("oi")          // true
+    Number.isNaN("oi")   // false
+
+Onde se erra: proteger o programa só com comparações. Com NaN, todas dão
+falso, e a sua conferência deixa passar:
+
+    NaN < 0    // false
+    NaN >= 0   // false

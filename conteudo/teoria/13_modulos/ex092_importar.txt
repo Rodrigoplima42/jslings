@@ -1,0 +1,23 @@
+Um arquivo de cada vez
+
+Sem módulos, todo o código dividia os mesmos nomes, e um arquivo estragava o
+outro. Com eles, o que nasce em um arquivo fica nele. Só sai o que tiver
+export, e só entra o que você pedir com import.
+
+    import { extname, join } from "node:path";
+    import { sep as barra } from "node:path";
+
+    extname("foto.png")        // ".png"
+    join("fotos", "sol.jpg")   // "fotos/sol.jpg"
+    barra                      // "/"
+
+O as dá outro nome a quem chega, para o caso de já haver um igual.
+
+Para um arquivo seu, o caminho começa com ./ e, no Node, leva a extensão:
+"./contas.js". Sem o ponto, ele procura um pacote instalado.
+
+Os import são resolvidos antes de tudo. Se um nome não existe, nenhuma linha
+roda.
+
+Onde se erra: esquecer as chaves. Sem elas, você pede a exportação principal
+do módulo, chamada default, que é outra coisa.

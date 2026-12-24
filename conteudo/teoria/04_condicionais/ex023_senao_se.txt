@@ -1,0 +1,27 @@
+A primeira porta que abre
+
+As condições são testadas de cima para baixo. No primeiro sim, o bloco dele
+roda, e o resto é pulado. Chegar à segunda pergunta já diz que a primeira
+deu não.
+
+    const hora = 14;
+    let parte;
+    if (hora < 12) {
+      parte = "manhã";
+    } else if (hora < 18) {
+      parte = "tarde";
+    } else {
+      parte = "noite";
+    }
+    parte   // "tarde"
+
+Não foi preciso escrever hora >= 12 na segunda.
+
+O else do fim é opcional, e pega tudo o que sobrou.
+
+Vários if soltos, sem o else, são outra coisa: todos são testados, e mais de
+um pode rodar.
+
+Onde se erra: pôr a pergunta mais larga em cima. Ela engole os casos das
+outras. Nada avisa, porque o código é válido. Confira com um valor de cada
+faixa, seguindo as perguntas com o dedo.

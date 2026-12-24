@@ -1,0 +1,23 @@
+O segundo lado pode nem rodar
+
+O && desiste no primeiro lado falso, e o || para no primeiro verdadeiro. O
+outro lado nem é calculado, e isso costuma ser usado de propósito:
+
+    const lista = [];
+    lista.length > 0 && lista[0].nome === "Ana"   // false
+
+Sem a primeira parte, ler o nome de algo que não existe derrubaria o
+programa.
+
+Outra surpresa: eles não devolvem true ou false, e sim um dos dois lados,
+aquele em que a decisão foi tomada.
+
+    "sol" && "mar"   // "mar"
+    0 && "mar"       // 0
+
+Quando os dois aparecem juntos, o && age antes do ||. Ponha parênteses e
+ninguém precisa lembrar disso.
+
+Onde se erra: ler em voz alta e escrever o que soou bem. "Sócios e crianças
+entram" pede um ||, porque basta ser um dos dois. Teste os quatro casos: sim
+e sim, sim e não, não e sim, não e não.

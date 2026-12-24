@@ -1,0 +1,27 @@
+Onde está ou se está
+
+O indexOf responde "onde?". Quando não há resposta, precisa de um número que
+nunca seja uma posição, e usa o -1. O includes responde "está?", com sim ou
+não.
+
+Usar a resposta de uma pergunta para outra dá errado duas vezes. O primeiro
+lugar da lista é 0, que conta como falso. E o "não achei" é -1, que conta
+como verdadeiro.
+
+    const v = ["a", "b"];
+    v.indexOf("a")    // 0
+    v.indexOf("z")    // -1
+    Boolean(0)        // false
+    Boolean(-1)       // true
+
+Os dois também existem nos textos:
+
+    "banana".includes("nan")   // true
+
+E os dois comparam com ===, sem converter:
+
+    [1, 2].includes("1")   // false
+
+Onde se erra: procurar um objeto. Um igual, criado na hora, não é o mesmo
+que está na lista, e a resposta é sempre não. Para isso há o some e o find,
+que vêm mais adiante.

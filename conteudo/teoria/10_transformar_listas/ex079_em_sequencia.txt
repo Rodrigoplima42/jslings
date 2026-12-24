@@ -1,0 +1,23 @@
+Uma linha de montagem
+
+Cada método recebe a lista que o anterior entregou. Os textos entram na
+mesma corrente, com o split no começo e o join no fim:
+
+    " pera, uva ,caju"
+      .split(",")
+      .map((fruta) => fruta.trim())
+      .toSorted()
+      .join(" e ")   // "caju e pera e uva"
+
+Leia como uma receita: corte nas vírgulas, limpe os espaços, ordene, junte.
+
+Uma linha que começa com ponto continua a de cima, então o ponto e vírgula
+só vem no fim.
+
+A ordem importa por dois motivos. Um passo pode jogar fora o que o próximo
+precisa. E, se o filtro vem cedo, os outros trabalham com menos itens.
+
+Onde se erra: tentar achar o defeito olhando a corrente inteira. Corte-a:
+guarde o resultado do primeiro passo em uma variável, mostre com console.log
+e vá acrescentando os outros. O passo em que a lista fica estranha é o
+culpado.

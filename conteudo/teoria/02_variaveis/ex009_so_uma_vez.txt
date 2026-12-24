@@ -1,0 +1,27 @@
+Um dono para cada nome
+
+No mesmo lugar, um nome só pode ser criado uma vez. Se o JavaScript deixasse
+criar de novo, você poderia apagar uma variável sem saber que ela já
+existia.
+
+O var, mais antigo, deixa. É um dos motivos de ele ter sido trocado pelo
+let.
+
+Dentro de outro par de chaves, o mesmo nome pode ser usado. É outra
+variável, que existe só ali:
+
+    let x = 1;
+    {
+      let x = 2;
+      x = 3;
+    }
+    x   // 1
+
+A de dentro esconde a de fora por um tempo. Funciona, mas confunde quem lê.
+
+O erro aparece antes de rodar, porque o JavaScript confere os nomes ao ler o
+arquivo.
+
+Onde se erra: copiar e colar uma linha com let ou const mais abaixo. O nome
+vem junto, e já tem dono. Tire a palavra, se a ideia é mudar o valor, ou
+escolha outro nome.

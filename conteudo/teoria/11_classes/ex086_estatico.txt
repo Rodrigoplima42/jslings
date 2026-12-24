@@ -1,0 +1,24 @@
+Funções que moram na classe
+
+Você já usa métodos assim há tempo: Math.max, Number.isNaN, Object.keys,
+Array.isArray. Ninguém cria um new Math. O nome antes do ponto é só o lugar
+em que a função mora.
+
+    class Moeda {
+      static simbolo = "R$";
+      static formatar(valor) {
+        return `${Moeda.simbolo} ${valor.toFixed(2)}`;
+      }
+    }
+
+    Moeda.formatar(5)          // "R$ 5.00"
+    new Moeda().formatar       // undefined
+
+O caminho contrário também não funciona. O objeto não tem o que é da classe.
+
+Uma pergunta ajuda a decidir. O método precisa dos dados de um objeto? Então
+é comum. Se só depende do que recebe, pode ser static.
+
+Onde se erra: usar o this pensando no objeto. Em um método static, não há
+objeto nenhum. Ali o this é a própria classe, e os campos que você procura
+não estão nela.

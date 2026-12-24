@@ -1,0 +1,22 @@
+Um nome precisa ser exato
+
+Para o JavaScript, cidade e Cidade são tão diferentes quanto gato e rato.
+
+    const cidade = "Olinda";
+    cidade   // "Olinda"
+    Cidade   // ReferenceError
+
+Há um costume que ajuda a acertar. Nomes comuns começam com minúscula. Com
+maiúscula começam as classes, que você verá mais adiante, como Date e Map.
+
+Este erro é diferente do anterior. Um problema de escrita impede o programa
+de começar. Um nome desconhecido só aparece quando a linha roda: o que vem
+antes dela já aconteceu.
+
+ReferenceError quer dizer "não conheço esse nome". Pode ser uma letra
+trocada, uma variável que nunca foi criada ou uma que não existe naquele
+ponto.
+
+Onde se erra: ler "is not defined" e tentar criar o que falta. Se o nome é
+de algo que já vem pronto, compare letra por letra. O editor ajuda: ele
+completa os nomes que conhece.

@@ -1,0 +1,24 @@
+Quem mexe na sua lista
+
+Alguns métodos mudam a própria lista, e outros devolvem uma nova. Pelo nome
+não dá para saber, e é preciso aprender um por um.
+
+    const v = [3, 1, 2];
+    const w = v.sort();
+    w === v   // true
+    v         // [1, 2, 3]
+
+O sort devolve a lista, o que engana: parece uma cópia, mas é a mesma.
+
+Em 2023, os três mais perigosos ganharam versões que não mexem no original:
+
+    const x = ["a", "b"];
+    x.toReversed()        // ["b", "a"]
+    x.toSpliced(0, 1)     // ["b"]
+    x                     // ["a", "b"]
+
+São os pares sort e toSorted, reverse e toReversed, splice e toSpliced.
+
+Onde se erra: ordenar dentro de uma função uma lista que veio de fora. Quem
+chamou só queria ver o resultado, e a lista dele mudou de ordem. Na dúvida,
+trabalhe em uma cópia.

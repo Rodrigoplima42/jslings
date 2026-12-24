@@ -1,0 +1,29 @@
+O que o new faz
+
+Escrever new faz três coisas: cria um objeto vazio, roda o constructor com
+esse objeto no this, e entrega o objeto pronto.
+
+    class Livro {
+      constructor(titulo) {
+        this.titulo = titulo;
+      }
+    }
+
+    const a = new Livro("Iracema");
+    const b = new Livro("Til");
+    a.titulo             // "Iracema"
+    b.titulo             // "Til"
+    a instanceof Livro   // true
+
+Cada objeto tem os seus dados. O molde é um só.
+
+As classes chegaram em 2015. Por baixo, uma classe ainda é uma função, e é
+por isso que esquecer o new parecia possível:
+
+    typeof Livro   // "function"
+
+O nome começa com maiúscula por costume, para lembrar que ali vai um new.
+
+Onde se erra: criar uma classe para tudo. Se você só precisa de alguns dados
+juntos, um objeto entre chaves basta. A classe compensa quando há dados e
+ações que andam juntos.

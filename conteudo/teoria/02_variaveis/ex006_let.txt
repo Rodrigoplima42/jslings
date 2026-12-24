@@ -1,0 +1,22 @@
+Um nome para um valor
+
+let cria um nome e o liga a um valor. Dali em diante, o nome vale o que
+estiver ligado a ele. Um valor novo desfaz a ligação antiga.
+
+    let nota = 7;
+    nota = 9;
+    nota = "dez";
+    nota   // "dez"
+
+Repare que o tipo também mudou. No JavaScript, quem tem tipo é o valor, e
+não a variável.
+
+Antigamente, dar valor a um nome que não existia criava uma variável visível
+no programa inteiro, sem aviso. Muitos defeitos nasceram assim. Em um
+módulo, como são os exercícios, isso virou erro.
+
+Em código antigo, você verá var no lugar de let. Ele tem regras estranhas, e
+não há motivo para usá-lo hoje.
+
+Onde se erra: ler o = como "é igual a". Ele é uma ordem: guarde o valor da
+direita no nome da esquerda. Por isso saldo = saldo + 1 faz sentido.

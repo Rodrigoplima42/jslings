@@ -1,0 +1,20 @@
+Quem sabe esperar
+
+O forEach chama a sua função e ignora o que ela devolve. Se ela é async, o
+que ele ignora é a promessa, ou seja, o aviso de que o trabalho ainda não
+acabou.
+
+O for...of faz um de cada vez, na ordem. Quando a ordem não importa, dá para
+começar todos juntos, com o map, que guarda as promessas:
+
+    const dobrar = async (n) => n * 2;
+    await Promise.all([1, 2, 3].map(dobrar))   // [2, 4, 6]
+
+Escolha pelo trabalho. Se cada passo depende do anterior, um por vez. Se são
+independentes, todos juntos.
+
+Onde se erra: usar async no filter, no some ou no every. Eles também não
+esperam. O que chega é uma promessa, que conta como verdadeira, e ninguém é
+filtrado:
+
+    [1, 2, 3].filter(async (n) => n > 100)   // [1, 2, 3]

@@ -1,0 +1,23 @@
+Um décimo não cabe
+
+O computador guarda números em base 2, com um espaço fixo. Nessa base, um
+décimo é uma dízima, como 1/3 é na nossa: 0,333... O que fica guardado é o
+valor mais próximo que cabe.
+
+    0.1 * 3        // 0.30000000000000004
+    0.5 + 0.25     // 0.75
+
+Metades, quartos e oitavos cabem certinho. Não é um defeito do JavaScript:
+quase todas as linguagens guardam os decimais assim.
+
+Para mostrar, o toFixed arredonda. Mas cuidado, porque ele devolve um texto:
+
+    (0.1 * 3).toFixed(2)   // "0.30"
+
+Os inteiros são exatos até uns 9 quatrilhões. É por isso que contar em
+centavos funciona.
+
+Onde se erra: comparar dois decimais com ===. Quando a conta não pode ser
+feita em inteiros, veja se a diferença é bem pequena:
+
+    Math.abs(0.1 * 3 - 0.3) < 0.0001   // true

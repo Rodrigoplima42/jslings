@@ -1,0 +1,23 @@
+Uma ficha com campos
+
+Uma lista guarda valores em ordem. Um objeto guarda valores com nome. Se
+você precisa lembrar que a posição 2 é a idade, era caso de objeto.
+
+    const carro = { marca: "Fiat", ano: 2010 };
+    carro.ano = 2011;
+    carro.cor = "azul";
+    carro   // { marca: "Fiat", ano: 2011, cor: "azul" }
+
+Dá para mudar e criar campos depois, mesmo com const, como nas listas.
+
+Um campo pode guardar qualquer coisa, inclusive uma lista ou outro objeto:
+
+    const pedido = { itens: ["café"], cliente: { nome: "Lia" } };
+    pedido.cliente.nome   // "Lia"
+
+Uma vírgula depois do último campo é permitida, e muita gente a põe sempre.
+Assim, acrescentar uma linha embaixo não exige mexer na de cima.
+
+Onde se erra: confundir os sinais. Dentro das chaves, usa-se dois pontos
+entre o nome e o valor, e vírgula entre os pares. O = e o ponto e vírgula
+não entram ali.

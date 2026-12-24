@@ -1,0 +1,18 @@
+Um entra, um sai
+
+O map percorre a lista por você. Para cada item, chama a sua função e guarda
+o que ela devolver. A lista nova tem sempre o mesmo tamanho da antiga.
+
+    ["sol", "nuvem"].map((p) => p.length)        // [3, 5]
+    ["a", "b"].map((letra, i) => `${i}${letra}`)   // ["0a", "1b"]
+    ["1", "2"].map(Number)                       // [1, 2]
+
+A função também recebe a posição. E, se já existe uma função que serve,
+basta passar o nome.
+
+Compare com um for: seria preciso criar uma lista vazia, percorrer e dar
+push. O map diz a mesma coisa em uma linha, e quem lê já sabe o que esperar.
+
+Onde se erra: abrir chaves na função e esquecer o return. O map não
+estranha. Ele guarda o que recebeu, e a lista sai cheia de undefined, com o
+tamanho certo. É um sinal fácil de reconhecer.

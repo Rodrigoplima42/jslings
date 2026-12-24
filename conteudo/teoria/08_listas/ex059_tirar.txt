@@ -1,0 +1,24 @@
+Uma letra de diferença
+
+O slice olha, e o splice opera. Um copia um pedaço e deixa tudo como estava.
+O outro corta a própria lista e devolve o que tirou.
+
+    const v = ["a", "b", "c", "d"];
+    v.splice(1, 2)   // ["b", "c"]
+    v                // ["a", "d"]
+
+Os números também têm sentidos diferentes. No slice, o segundo é onde parar.
+No splice, é quantos tirar.
+
+O splice ainda põe itens no lugar, com os valores que vierem depois:
+
+    v.splice(1, 0, "x", "y");
+    v   // ["a", "x", "y", "d"]
+
+Aqui, 0 quer dizer "não tire nenhum, só insira".
+
+Se a ideia é tirar por uma condição, e não por uma posição, o filter costuma
+ser mais claro. Ele vem mais adiante.
+
+Onde se erra: tirar itens enquanto percorre a mesma lista. Os seguintes
+andam uma posição para trás, e o laço pula um deles.

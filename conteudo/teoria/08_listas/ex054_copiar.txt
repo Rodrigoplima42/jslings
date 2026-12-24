@@ -1,0 +1,30 @@
+Uma caixa, duas etiquetas
+
+Números e textos são copiados quando você os guarda em outra variável. Com
+listas e objetos, o que se copia é o caminho até eles. Continua havendo um
+só.
+
+O mesmo vale quando uma função recebe uma lista: ela recebe o caminho, e
+pode mexer na sua.
+
+    function limpar(lista) {
+      lista.length = 0;
+    }
+
+    const notas = [7, 8];
+    limpar(notas);
+    notas   // []
+
+Os três pontos criam uma lista nova, mas só copiam o primeiro nível. Se os
+itens forem listas, elas continuam as mesmas:
+
+    const a = [[1], [2]];
+    const b = [...a];
+    b[0].push(9);
+    a[0]   // [1, 9]
+
+Para copiar tudo, até o fundo, existe a structuredClone.
+
+Onde se erra: não perceber que algo mudou "sozinho". Se uma lista aparece
+diferente sem que você tenha mexido, procure quem mais tem uma etiqueta para
+ela.

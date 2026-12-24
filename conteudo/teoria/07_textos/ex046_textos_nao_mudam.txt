@@ -1,0 +1,28 @@
+Sempre um texto novo
+
+Um texto, depois de criado, é para sempre o mesmo. Nenhum método o altera.
+Todos devolvem outro.
+
+    const s = "  Olá  ";
+    s.trim()   // "Olá"
+    s          // "  Olá  "
+
+É por isso que dá para emendar um no outro. Cada um trabalha com o texto que
+o anterior devolveu:
+
+    s.trim().toLowerCase().length   // 3
+
+Nem trocar uma letra é permitido:
+
+    let bicho = "gato";
+    bicho[0] = "r";   // TypeError
+
+Isso tem uma vantagem. Você pode passar um texto para qualquer função sem
+medo de que ela o estrague.
+
+Com listas é diferente: vários métodos mexem nelas de verdade. Vale prestar
+atenção em qual é o caso.
+
+Onde se erra: chamar o método em uma linha sozinha. O texto novo foi criado,
+ninguém guardou, e ele se perdeu. Se o resultado importa, precisa de um
+nome, novo ou o mesmo.

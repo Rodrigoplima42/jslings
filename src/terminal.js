@@ -65,6 +65,7 @@ const cor = (codigo) => (texto) => (comCor ? `\x1b[${codigo}m${texto}\x1b[0m` : 
 export const verde = cor(32);
 export const vermelho = cor(31);
 export const amarelo = cor(33);
+export const magenta = cor(35);
 export const ciano = cor(36);
 export const negrito = cor(1);
 export const apagado = cor(2);

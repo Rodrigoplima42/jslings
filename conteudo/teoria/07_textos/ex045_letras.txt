@@ -1,0 +1,26 @@
+Contar a partir do zero
+
+A posição diz quantas letras pular desde o começo. Para a primeira, nenhuma.
+Por isso a última posição é sempre o tamanho menos 1.
+
+    const palavra = "livro";
+    palavra.at(2)                    // "v"
+    palavra.at(-2)                   // "r"
+    palavra[palavra.length - 1]      // "o"
+
+Os colchetes são o jeito mais antigo, e o at chegou em 2022. A diferença
+está nos negativos: com colchetes, eles não contam do fim.
+
+    palavra[-1]   // undefined
+
+Uma posição que não existe também dá undefined, nos dois jeitos, sem nenhum
+erro.
+
+Não há um tipo para uma letra só. Ela é um texto de tamanho 1.
+
+Para o caminho contrário, da letra para a posição, há o indexOf:
+
+    palavra.indexOf("v")   // 2
+
+Onde se erra: usar o tamanho como posição. Em uma palavra de 5 letras, as
+posições vão de 0 a 4, e a 5 já está fora.

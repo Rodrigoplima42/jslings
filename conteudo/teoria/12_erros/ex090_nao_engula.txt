@@ -1,0 +1,30 @@
+O silêncio é o pior erro
+
+Um catch que aceita tudo esconde até os seus próprios enganos: um nome
+trocado, um campo que não existe. O programa parece saudável e devolve
+valores errados.
+
+Trate só o que você esperava. O resto sobe:
+
+    import { readFileSync } from "node:fs";
+
+    function lerOuVazio(arquivo) {
+      try {
+        return readFileSync(arquivo, "utf8");
+      } catch (e) {
+        if (e.code !== "ENOENT") throw e;
+        return "";
+      }
+    }
+
+    lerOuVazio("nao-existe.txt")   // ""
+    lerOuVazio(".")                // Error
+
+ENOENT é o código do sistema para "não existe". Tentar ler uma pasta é outro
+problema, e continua aparecendo.
+
+O throw de dentro do catch lança o mesmo erro, com o lugar original
+guardado.
+
+Onde se erra: um catch vazio. É a origem de horas de procura, porque ninguém
+fica sabendo que algo falhou. Se não há o que fazer com o erro, não o pegue.

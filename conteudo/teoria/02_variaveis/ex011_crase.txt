@@ -1,0 +1,24 @@
+Um texto com janelas
+
+Entre crases, cada ${} é uma janela para o código. O que está nela é
+calculado, transformado em texto e posto no lugar.
+
+    const preco = 5;
+    `Dois cafés: ${preco * 2} reais`   // "Dois cafés: 10 reais"
+    `Já é tarde? ${21 > 18}`           // "Já é tarde? true"
+
+Cabe qualquer coisa que tenha um valor: contas, comparações, chamadas de
+função.
+
+Sem isso, é preciso emendar os pedaços com +, e é fácil esquecer um espaço
+no caminho:
+
+    "Dois cafés: " + preco * 2 + " reais"   // "Dois cafés: 10 reais"
+
+Um texto entre crases também pode ocupar várias linhas, com as quebras
+guardadas como foram escritas.
+
+No teclado brasileiro, a crase fica na tecla do acento agudo, com Shift.
+
+Onde se erra: confundir a crase com a aspa simples, que é quase igual. Se o
+${} aparecer na tela como foi escrito, as aspas em volta não são crases.

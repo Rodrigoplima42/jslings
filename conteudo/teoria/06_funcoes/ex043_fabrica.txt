@@ -1,0 +1,23 @@
+A mochila da função
+
+Uma função leva com ela as variáveis do lugar em que nasceu, como em uma
+mochila. Mesmo longe dali, ela ainda as alcança.
+
+    const multiplicador = (fator) => (n) => n * fator;
+    const triplo = multiplicador(3);
+    const metade = multiplicador(0.5);
+    triplo(10)   // 30
+    metade(10)   // 5
+
+A função de fora já terminou, mas o fator continua vivo, porque alguém ainda
+precisa dele. E cada chamada cria uma mochila nova: o 3 de uma não se
+mistura com o 0.5 da outra.
+
+Ninguém de fora consegue mexer no fator. É um jeito de guardar um dado
+protegido, usado muito antes de existirem as classes.
+
+O que é criado dentro da função de dentro não vai na mochila. Nasce e morre
+a cada chamada.
+
+Onde se erra: não distinguir o que deve durar do que deve recomeçar. O lugar
+em que a variável é criada decide isso.

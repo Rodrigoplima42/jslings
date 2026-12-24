@@ -1,0 +1,25 @@
+Sair ou pular
+
+O break abandona o laço. Serve para parar de procurar quando já se achou:
+
+    let n = 2;
+    while (true) {
+      if (91 % n === 0) break;
+      n++;
+    }
+    n   // 7
+
+Este procura o menor divisor de 91. A condição do alto é sempre verdadeira,
+e quem encerra é o break.
+
+O continue desiste só desta volta. No for, o passo ainda é dado antes da
+próxima.
+
+Ele evita um bloco dentro do outro. Os casos que não interessam saem no
+começo, e o resto do código fica reto.
+
+Os dois só alcançam o laço mais próximo. Para sair de dois de uma vez, o
+mais simples é pôr tudo em uma função e usar return.
+
+Onde se erra: em um while, pôr o continue antes da linha que faz o laço
+andar. Ela é pulada, a condição nunca muda, e o programa fica preso.

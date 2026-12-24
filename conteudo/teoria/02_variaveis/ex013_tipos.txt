@@ -1,0 +1,23 @@
+Os tipos de valor
+
+São poucos: texto, número, boolean, undefined, null, objeto, e mais dois que
+quase não aparecem. Não há um tipo para inteiros e outro para decimais. Tudo
+é number.
+
+    typeof 3.5       // "number"
+    typeof 3         // "number"
+    typeof [1, 2]    // "object"
+    typeof null      // "object"
+
+O último é um defeito da primeira versão. Quando alguém notou, já havia
+páginas demais contando com ele, e ficou assim para sempre.
+
+Uma lista é um tipo de objeto. Para reconhecê-la, há outra pergunta:
+
+    Array.isArray([1, 2])   // true
+
+O typeof devolve um texto, sempre em minúsculas.
+
+Onde se erra: achar que um número entre aspas é número porque se parece com
+um. O valor 7 e o texto "7" aparecem iguais em uma página, mas se comportam
+de outro jeito nas contas. Tudo o que é digitado chega como texto.

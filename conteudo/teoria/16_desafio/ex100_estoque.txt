@@ -1,0 +1,24 @@
+As peças juntas
+
+O programa tem três camadas, e cada uma confia na anterior. A primeira faz
+de um texto um pedido confiável, ou lança um erro. A segunda guarda os
+números. A terceira usa as duas e aplica a regra do estoque.
+
+Conferir tudo na entrada é o que deixa o resto simples. Depois dela, ninguém
+precisa perguntar de novo se a quantidade é um número.
+
+Vale conhecer alguns casos traiçoeiros da entrada:
+
+    "a  b".split(" ")   // ["a", "", "b"]
+    Number("")          // 0
+    Number("2.5")       // 2.5
+
+Dois espaços seguidos criam um pedaço vazio, e um pedaço vazio vira 0. Cada
+regra do enunciado existe por algum motivo assim.
+
+Onde se erra: escrever as três partes e só então rodar. Faça uma, salve,
+veja um ✓ a mais e siga.
+
+Depois daqui, há a MDN, a documentação mais completa, com partes em
+português, e o livro "Eloquent JavaScript", de graça na internet. E o
+typelings, para pôr tipos em tudo isto.

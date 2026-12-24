@@ -1,0 +1,26 @@
+O que sobrar
+
+Os três pontos juntam em uma lista tudo o que não coube nos parâmetros
+anteriores.
+
+    function premiar(primeiro, ...outros) {
+      return `${primeiro} e mais ${outros.length}`;
+    }
+
+    premiar("Ana", "Bia", "Caio")   // "Ana e mais 2"
+    premiar("Ana")                  // "Ana e mais 0"
+
+Quando não sobra nada, vem uma lista vazia, e não undefined. Por isso um
+laço sobre ela funciona sempre.
+
+Só pode haver um, e no fim, porque ele leva o resto todo.
+
+É assim que o console.log e o Math.max aceitam quantos valores você quiser.
+
+Em código antigo, você verá uma variável chamada arguments, que aparece
+dentro da função sem ninguém criar. Ela não é uma lista de verdade, e os
+três pontos vieram para o lugar dela.
+
+Onde se erra: confundir quem chama com quem recebe. Na função, os três
+pontos juntam. Na chamada, os mesmos três pontos espalham, e isso você verá
+nas listas.

@@ -1,0 +1,27 @@
+Só quando falta
+
+O valor padrão entra quando o parâmetro é undefined, ou seja, quando ninguém
+passou nada.
+
+    function potencia(base, expoente = 2) {
+      return base ** expoente;
+    }
+
+    potencia(3)         // 9
+    potencia(2, 3)      // 8
+    potencia(5, null)   // 1
+
+O null não conta como falta. Ele chegou como null e, na conta, virou 0.
+
+O padrão é calculado de novo a cada chamada, e pode usar os parâmetros que
+vieram antes:
+
+    const caixa = (largura, altura = largura) => largura * altura;
+    caixa(4)   // 16
+
+Antes de 2015 isso não existia, e as funções começavam com linhas como nome
+= nome || "visitante", que tratavam o texto vazio como falta.
+
+Onde se erra: pôr o parâmetro opcional antes do obrigatório. Para usar o
+padrão do primeiro, quem chama teria que escrever undefined no lugar dele.
+Deixe os opcionais no fim.

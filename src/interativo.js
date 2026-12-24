@@ -22,6 +22,7 @@ class Interativo {
   #conteudo;
   #dicasVisiveis = 0;
   #confirmandoRecomeco = false;
+  #naTeoria = false;
   #aviso = "";
 
   constructor(curso) {
@@ -44,12 +45,18 @@ class Interativo {
   async #tratar(tecla) {
     if ([ENTER, ESC, APAGAR].includes(tecla)) return;
     const confirmou = this.#confirmandoRecomeco;
+    const estavaNaTeoria = this.#naTeoria;
     this.#confirmandoRecomeco = false;
+    this.#naTeoria = false;
     this.#aviso = "";
     switch (tecla) {
       case "d":
         if (this.#dicasVisiveis < this.#exercicio.dicas.length) this.#dicasVisiveis++;
         else this.#aviso = "Essas são todas as dicas deste exercício.";
+        this.#desenhar();
+        break;
+      case "e":
+        this.#naTeoria = !estavaNaTeoria;
         this.#desenhar();
         break;
       case "n":
@@ -80,6 +87,8 @@ class Interativo {
       case "s":
       case "q":
         return "sair";
+      default:
+        this.#naTeoria = estavaNaTeoria; // a tela continua como está
     }
   }
 
@@ -106,6 +115,7 @@ class Interativo {
   async #avaliar() {
     this.#aviso = "";
     this.#confirmandoRecomeco = false;
+    this.#naTeoria = false;
     this.#exercicio.garantirArquivo();
     this.#conteudo = readFileSync(this.#exercicio.arquivo, "utf8");
     this.#resultado = await avaliar(this.#exercicio);
@@ -116,26 +126,33 @@ class Interativo {
   #desenhar() {
     terminal.limpar();
     tela.cabecalho(this.#curso, this.#exercicio);
-    tela.resultado(this.#resultado);
-    if (this.#passou) tela.solucao(this.#exercicio);
-    if (this.#dicasVisiveis > 0) tela.dicas(this.#exercicio, this.#resultado, this.#dicasVisiveis);
+    if (this.#naTeoria) {
+      tela.teoria(this.#exercicio);
+    } else {
+      tela.resultado(this.#resultado);
+      if (this.#passou) tela.solucao(this.#exercicio);
+      if (this.#dicasVisiveis > 0) tela.dicas(this.#exercicio, this.#resultado, this.#dicasVisiveis);
+    }
     if (this.#aviso) console.log(`\n${amarelo(this.#aviso)}`);
     console.log(`\n${this.#botoes()}`);
   }
 
+  /** Em duas linhas, para caber em 80 colunas: as do exercício e as do curso. */
   #botoes() {
-    const opcoes = {
+    const doExercicio = {
       d: this.#dicasVisiveis > 0 ? "mais dica" : "dica",
+      e: this.#naTeoria ? "voltar" : "teoria",
       ...(this.#passou ? { n: "próximo" } : { p: "pular" }),
-      l: "lista",
-      r: "recomeçar",
-      t: "resetar tudo",
-      s: "sair",
     };
-    const linha = Object.entries(opcoes)
-      .map(([tecla, nome]) => `${negrito(`[${tecla}]`)} ${nome}`)
-      .join("  ");
-    return terminal.teclaDireta ? linha : linha + apagado("  (tecla + Enter)");
+    const doCurso = { l: "lista", r: "recomeçar", t: "resetar tudo", s: "sair" };
+    const linhas = [doExercicio, doCurso]
+      .map((opcoes) =>
+        Object.entries(opcoes)
+          .map(([tecla, nome]) => `${negrito(`[${tecla}]`)} ${nome}`)
+          .join("  "),
+      )
+      .join("\n");
+    return terminal.teclaDireta ? linhas : linhas + apagado("  (tecla + Enter)");
   }
 
   async #escolherNoMapa() {

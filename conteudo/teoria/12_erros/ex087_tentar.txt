@@ -1,0 +1,26 @@
+Um erro que sobe
+
+Quando algo dá errado, o JavaScript abandona a linha, sai da função e vai
+para quem a chamou, e para quem chamou essa. Sobe até achar um try. Se não
+acha, o programa acaba.
+
+    let motivo;
+    try {
+      null.tamanho;
+      motivo = "nunca chega aqui";
+    } catch (erro) {
+      motivo = erro.name;
+    }
+    motivo   // "TypeError"
+
+O resto do try é pulado. Depois do catch, a vida segue normalmente.
+
+O catch recebe o erro, com o nome e a mensagem. Se você não precisa dele,
+pode tirar os parênteses.
+
+Um erro de escrita não pode ser pego assim, porque o arquivo nem chega a
+rodar.
+
+Onde se erra: pôr código demais no try. Quanto mais linhas, mais erros
+diferentes caem no mesmo catch, e fica difícil saber qual aconteceu. Deixe
+ali só o que pode falhar por um motivo que você já conhece.

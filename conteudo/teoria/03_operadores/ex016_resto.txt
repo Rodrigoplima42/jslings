@@ -1,0 +1,27 @@
+Dar voltas
+
+O resto aparece sempre que algo se repete em ciclos: horas, dias da semana,
+a vez de cada jogador.
+
+    (22 + 5) % 24   // 3
+    8 % 2           // 0
+    7.5 % 2         // 1.5
+
+Às 22 horas, mais 5, são 3 da manhã. E um número é par quando a sobra por 2
+é 0.
+
+A divisão nunca é inteira no JavaScript, porque não há um tipo só para
+inteiros. Quem corta as casas é você, e há mais de um jeito:
+
+    Math.trunc(-3.5)   // -3
+    Math.floor(-3.5)   // -4
+    Math.round(3.5)    // 4
+
+O trunc joga fora o que vem depois do ponto. O floor vai sempre para baixo.
+Nos positivos, os dois dão no mesmo.
+
+Onde se erra: nos negativos, a sobra também é negativa. Por isso, para saber
+se um número é ímpar, veja se a sobra é diferente de 0, e não se é igual a
+1.
+
+    -7 % 2   // -1

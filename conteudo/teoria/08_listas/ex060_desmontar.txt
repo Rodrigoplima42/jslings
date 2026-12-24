@@ -1,0 +1,26 @@
+Do lado esquerdo do igual
+
+Do lado direito, os colchetes criam uma lista. Do lado esquerdo, eles
+desmontam uma. O desenho é o mesmo, visto no espelho.
+
+    const [primeira, ...resto] = ["a", "b", "c"];
+    primeira   // "a"
+    resto      // ["b", "c"]
+
+Dá para pôr um valor reserva para o caso de faltar item:
+
+    const [x = 1, y = 1] = [5];
+    x   // 5
+    y   // 1
+
+E é o jeito mais curto de trocar dois valores, sem uma variável no meio:
+
+    let p = 1, q = 2;
+    [p, q] = [q, p];
+    p   // 2
+
+Os nomes são livres, porque o que conta é a posição.
+
+Onde se erra: trocar os colchetes por chaves. Chaves procuram pelo nome do
+campo. Uma lista não tem um campo com aquele nome, e a variável fica
+undefined, sem erro nenhum.

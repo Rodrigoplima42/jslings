@@ -2,6 +2,7 @@
 
 import { relative } from "node:path";
 import { explicar } from "./explicador.js";
+import { colorir } from "./realce.js";
 import { amarelo, apagado, ciano, negrito, verde, vermelho } from "./terminal.js";
 
 const MAX_LINHAS_SEM_FIM = 8;
@@ -79,6 +80,16 @@ export function dicas(exercicio, r, quantas) {
   for (const [i, dica] of todas.slice(0, quantas).entries()) {
     console.log(amarelo(negrito(`Dica ${i + 1} de ${todas.length}`)));
     recuado(dica);
+  }
+}
+
+/** O botão de teoria: o que está por trás do exercício, sem entregar a resposta. */
+export function teoria(exercicio) {
+  const [titulo, ...linhas] = exercicio.teoria.split("\n");
+  console.log(amarelo(negrito(`Teoria: ${titulo}`)));
+  for (const linha of linhas) {
+    // Os exemplos de código são as linhas recuadas.
+    console.log(linha && `  ${linha.startsWith("    ") ? colorir(linha) : linha}`);
   }
 }
 

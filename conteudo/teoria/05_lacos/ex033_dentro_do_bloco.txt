@@ -1,0 +1,24 @@
+Onde um nome existe
+
+Um par de chaves é uma sala. O que nasce nela só existe nela. De dentro se
+vê o que está fora, mas de fora não se vê o que está dentro.
+
+    const cor = "azul";
+    if (cor === "azul") {
+      const aviso = `é ${cor}`;
+      console.log(aviso);   // é azul
+    }
+    aviso   // ReferenceError
+
+Em um laço, cada volta é uma sala nova. A variável criada ali nasce de novo,
+e o que foi guardado na volta anterior se perde.
+
+O var, mais antigo, atravessa as chaves e só respeita as da função. Por isso
+causava tanta surpresa.
+
+Criar cada variável no menor lugar possível é bom: menos código pode mexer
+nela.
+
+Onde se erra: criar outra variável com o mesmo nome fora, só para o erro
+sumir, e deixar a de dentro. São duas, e a de fora nunca muda. Deve sobrar
+um let só.

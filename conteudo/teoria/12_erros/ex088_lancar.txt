@@ -1,0 +1,22 @@
+O que vale a pena lançar
+
+O JavaScript deixa lançar qualquer valor, até um número. Mas quem pega
+espera um erro de verdade, com alguns campos prontos:
+
+    const e = new Error("acabou o café");
+    e.message                 // "acabou o café"
+    e.name                    // "Error"
+    "acabou o café".message   // undefined
+
+O stack é o mais útil: conta em que linha o erro nasceu e quem chamou quem
+até ali. Um texto não tem nada disso.
+
+Há tipos prontos para casos comuns, como RangeError, para um valor fora da
+faixa, e TypeError, para um do tipo errado.
+
+O throw encerra a função, como um return. A diferença é que quem chamou não
+pode ignorá-lo por distração.
+
+Onde se erra: criar o erro e não lançar. Um new Error sozinho em uma linha é
+só um objeto que ninguém usou, e o programa segue como se estivesse tudo
+bem.

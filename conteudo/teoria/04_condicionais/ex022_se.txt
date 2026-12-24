@@ -1,0 +1,24 @@
+Por que o JavaScript aceita
+
+Guardar também tem um valor, que é o que foi guardado. E o if aceita
+qualquer valor, não só true e false. Juntando as duas regras, um = dentro do
+if é código válido:
+
+    let luz = "apagada";
+    if (luz = "acesa") {
+      console.log("Dá para ler");   // Dá para ler
+    }
+    luz   // "acesa"
+
+O bloco rodou e, pior, a variável mudou. O resto do programa segue com um
+valor que ninguém escolheu.
+
+O const ajuda. Se o nome não pode mudar, o engano derruba o programa na
+hora, em vez de passar escondido.
+
+    const senha = 1234;
+    if (senha = 1) {}   // TypeError
+
+Onde se erra: olhar só para a mensagem que apareceu na tela. Se um if faz
+sempre a mesma coisa, seja qual for o valor, desconfie primeiro da condição.
+Um para guardar, três para comparar.

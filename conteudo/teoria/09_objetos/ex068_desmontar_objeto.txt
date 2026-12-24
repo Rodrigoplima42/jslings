@@ -1,0 +1,25 @@
+Pedir pelo nome
+
+Em uma lista, conta a posição. Em um objeto, conta o nome, e a ordem não
+importa. Se o nome não existe, a variável fica undefined, sem erro.
+
+O uso mais comum é nos parâmetros. Quem chama manda um objeto, e a função
+pega só o que quer:
+
+    function area({ largura, altura = 1 }) {
+      return largura * altura;
+    }
+
+    area({ altura: 2, largura: 5 })   // 10
+    area({ largura: 5 })              // 5
+
+Assim a chamada se explica sozinha, e a ordem deixa de ser um problema.
+
+Para dar outro nome, os dois pontos se leem como "vai para". Um texto também
+tem campos, como o length:
+
+    const { length: tamanho } = "banana";
+    tamanho   // 6
+
+Onde se erra: inverter os dois lados dos dois pontos. À esquerda fica o que
+já existe no objeto. À direita, o nome que você está inventando.

@@ -1,0 +1,24 @@
+O sinal com dois trabalhos
+
+O + soma números e junta textos. Se os lados são diferentes, quem ganha é o
+texto. Os outros sinais só sabem fazer contas, então com eles é o texto que
+vira número:
+
+    "7" - 2         // 5
+    "3" * "4"       // 12
+    1 + 2 + "a"     // "3a"
+    "a" + 1 + 2     // "a12"
+
+As duas últimas mostram que a conta anda da esquerda para a direita. Na
+primeira, 1 + 2 ainda são dois números.
+
+Isso torna o defeito traiçoeiro. O desconto e a multiplicação saem certos, e
+só a soma dá errado.
+
+Converta na entrada do programa, assim que o valor chega, e trabalhe só com
+números dali em diante.
+
+Onde se erra: converter o texto vazio. Ele vira 0, e não NaN. Um campo que
+ninguém preencheu parece um zero digitado.
+
+    Number("")   // 0

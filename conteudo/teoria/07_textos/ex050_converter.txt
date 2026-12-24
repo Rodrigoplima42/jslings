@@ -1,0 +1,26 @@
+Rígido ou tolerante
+
+O Number quer que o texto inteiro seja um número. O parseInt lê até onde
+consegue e para. Nenhum é melhor: um serve para conferir, e o outro, para
+aproveitar.
+
+    Number(" 42 ")        // 42
+    Number("4 2")         // NaN
+    parseFloat("3.5kg")   // 3.5
+    parseInt("kg3", 10)   // NaN
+
+Os espaços das pontas não atrapalham. O parseFloat aceita as casas decimais,
+que o parseInt joga fora.
+
+A base serve para outros sistemas de números. Na base 2, só há 0 e 1:
+
+    parseInt("101", 2)   // 5
+
+No Brasil há um detalhe: o JavaScript só conhece o ponto. Com a nossa
+vírgula, um recusa e o outro corta sem avisar:
+
+    Number("3,5")       // NaN
+    parseFloat("3,5")   // 3
+
+Onde se erra: usar o tolerante para conferir o que foi digitado. "12abc"
+vira 12, e o engano de quem digitou passa por certo.

@@ -1,0 +1,23 @@
+Parar no meio do caminho
+
+O ?. pergunta se há algo à esquerda. Se não há, a conta para ali e vale
+undefined. Tudo o que vem depois no mesmo caminho também é pulado:
+
+    const config = { tela: null };
+    config.tela?.tamanho.largura   // undefined
+
+Ele também serve para listas e para funções que podem não existir:
+
+    config.cores?.[0]     // undefined
+    config.aoSair?.()     // undefined
+
+E combina bem com o ??, que dá um valor reserva:
+
+    config.tela?.cor ?? "azul"   // "azul"
+
+A mensagem do erro diz duas coisas: o que você tentou ler e de que valor. Em
+"properties of null (reading 'x')", o problema está em quem vem antes do x.
+
+Onde se erra: espalhar ?. por todo lado. Se algo devia sempre existir, o
+erro é um favor: ele mostra o lugar do problema. Com o ?., o undefined segue
+viagem e aparece longe dali.

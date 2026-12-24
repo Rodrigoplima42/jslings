@@ -1,0 +1,25 @@
+Mudar por dentro
+
+O const prende o nome à lista, como uma etiqueta colada em uma caixa. Pôr
+coisas na caixa pode. Colar a etiqueta em outra caixa, não.
+
+Além do push, há três irmãos. Dois mexem no fim, e dois no começo:
+
+    const fila = ["b"];
+    fila.push("c", "d")   // 3
+    fila.unshift("a")     // 4
+    fila.pop()            // "d"
+    fila.shift()          // "a"
+    fila                  // ["b", "c"]
+
+Os que põem devolvem o novo tamanho. Os que tiram devolvem o item tirado.
+
+Mexer no fim é rápido. No começo, todos os itens precisam mudar de posição,
+o que pesa em listas muito grandes.
+
+Onde se erra: guardar o que o push devolve, achando que é a lista. É um
+número, e a lista se perde:
+
+    let nomes = ["Ana"];
+    nomes = nomes.push("Bia");
+    nomes   // 2

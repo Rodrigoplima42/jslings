@@ -1,0 +1,27 @@
+Estar lá quando o erro chega
+
+Uma função async que lança um erro não derruba quem a chamou. O erro fica
+guardado na promessa, e só aparece quando alguém espera por ela.
+
+    const falhar = async () => {
+      throw new Error("caiu");
+    };
+
+    let motivo;
+    try {
+      await falhar();
+    } catch (erro) {
+      motivo = erro.message;
+    }
+    motivo   // "caiu"
+
+O try só protege enquanto a função está dentro dele. Devolver a promessa sem
+esperar é sair pela porta com o problema ainda no bolso.
+
+Há também um jeito de tratar a falha na própria promessa, comum em código
+mais antigo:
+
+    await falhar().catch(() => "reserva")   // "reserva"
+
+Onde se erra: chamar uma função async e não esperar nunca. Se ela falhar,
+não há quem pegue o erro, e o Node encerra o programa.

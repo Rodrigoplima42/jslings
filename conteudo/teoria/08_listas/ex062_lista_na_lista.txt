@@ -1,0 +1,28 @@
+Lista de listas
+
+O JavaScript não tem um tipo para tabelas. Tem listas, e uma lista pode
+guardar outras. Leia um par de colchetes de cada vez: t[2] já é uma linha
+inteira, e [0] escolhe dentro dela.
+
+    const t = [
+      ["a", "b"],
+      ["c", "d"],
+      ["e", "f"],
+    ];
+    t[2]          // ["e", "f"]
+    t[2][0]       // "e"
+    t.length      // 3
+    t[0].length   // 2
+
+Se a linha não existe, t[9] é undefined, e o segundo par de colchetes
+derruba o programa. Se só a coluna não existe, vem undefined, sem erro.
+
+Para criar uma tabela, há uma armadilha famosa. O fill repete a mesma lista
+em todas as linhas:
+
+    const m = Array(2).fill([]);
+    m[0].push(1);
+    m[1]   // [1]
+
+Onde se erra: inverter linha e coluna. Em uma tabela quadrada, nada cai, e
+só o valor sai trocado. Pense em um cinema: fila, cadeira.

@@ -1,0 +1,23 @@
+Uma resposta para a lista toda
+
+Os dois fazem a mesma pergunta a cada item e juntam as respostas em uma. O
+every junta com "e", o some junta com "ou".
+
+    const v = [2, 4, 5];
+    v.every((n) => n % 2 === 0)   // false
+    v.some((n) => n % 2 === 0)    // true
+
+Eles param assim que a resposta está decidida. O every, no primeiro não. O
+some, no primeiro sim.
+
+Em uma lista vazia, o resultado surpreende:
+
+    [].every((n) => n > 0)   // true
+    [].some((n) => n > 0)    // false
+
+Faz sentido: não há nenhum item que desminta o every, e nenhum que confirme
+o some. Se a lista vazia não deve valer, confira o tamanho também.
+
+Onde se erra: traduzir a frase ao pé da letra. "Nenhum reprovado" é o
+contrário de "algum reprovado", e se escreve com ! na frente. Diga a frase
+com "todos" ou com "algum", e o método aparece.

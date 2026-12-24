@@ -1,0 +1,23 @@
+As três partes
+
+O começo roda uma vez. Depois vem o ciclo: testa a condição, roda o bloco,
+dá o passo e testa de novo.
+
+    let soma = 0;
+    for (let i = 10; i <= 50; i += 10) {
+      soma += i;
+    }
+    soma   // 150
+
+O passo pode ser qualquer conta, e não só i++.
+
+Quem vai juntando um resultado, como a soma, nasce fora do laço. Lá dentro,
+começaria de novo a cada volta.
+
+Dá para prever as voltas sem rodar. Com < e começando em 0, a quantidade é o
+próprio número da condição. É o jeito mais comum, porque as posições de uma
+lista também começam em 0.
+
+Onde se erra: errar por um. Quase sempre é a diferença entre < e <=. Não
+ajuste no chute: olhe só para as pontas. Com que valor o i entra na primeira
+volta, e com qual na última?

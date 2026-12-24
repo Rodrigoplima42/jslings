@@ -1,0 +1,24 @@
+Onde o JavaScript roda
+
+O JavaScript nasceu em 1995, dentro de um navegador, para dar vida às
+páginas. A primeira versão ficou pronta em dez dias. Hoje ele também roda
+fora do navegador, com o Node, que é o que você usa aqui.
+
+    console.log("sol");
+    console.log("mar");
+
+    // sol
+    // mar
+
+O console.log é uma função. O que vai entre os parênteses é o que ela
+recebe.
+
+O Node lê o arquivo inteiro antes de rodar a primeira linha. Se há um
+problema de escrita em qualquer lugar, nada roda, nem o que vem antes dele.
+
+O ponto e vírgula no fim da linha é quase sempre opcional, porque o
+JavaScript completa os que faltam. Os exercícios usam sempre, para não
+depender disso.
+
+Onde se erra: procurar o defeito só no ponto marcado. Ali é onde o
+JavaScript desistiu de entender. O que falta costuma estar um pouco antes.

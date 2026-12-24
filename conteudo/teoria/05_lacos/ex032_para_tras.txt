@@ -1,0 +1,26 @@
+O laço que nem começa
+
+A condição do for não quer dizer "até". Quer dizer "enquanto". Ela é testada
+antes de cada volta, inclusive da primeira. Se já começa falsa, o bloco não
+roda nenhuma vez, e o JavaScript não acha isso estranho.
+
+    for (let i = 10; i > 0; i -= 4) {
+      console.log(i);
+    }
+
+    // 10
+    // 6
+    // 2
+
+Depois do 2 viria o -2, que não passa no teste.
+
+O contrário também acontece. Se o passo vai para um lado e a condição espera
+do outro, ela nunca fica falsa, e o laço não termina.
+
+Para percorrer uma lista ao contrário, há uma cópia pronta:
+
+    [1, 2, 3].toReversed()   // [3, 2, 1]
+
+Onde se erra: trocar o começo e o passo e esquecer a condição. Quando o
+sentido muda, as três partes mudam. Se nada aparece na tela, teste a
+condição de cabeça com o primeiro valor.

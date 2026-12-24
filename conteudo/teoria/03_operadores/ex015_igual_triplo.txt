@@ -1,0 +1,21 @@
+A comparação que ajuda demais
+
+O == nasceu para ser gentil: se os tipos são diferentes, ele converte. As
+regras da conversão são tantas que quase ninguém sabe de cor, e os
+resultados não combinam entre si:
+
+    0 == ""       // true
+    0 == "0"      // true
+    "" == "0"     // false
+    null == 0     // false
+
+Se o primeiro e o segundo valem, o terceiro também devia valer.
+
+O === não converte nada. Tipos diferentes, resposta false, e pronto.
+
+Há um único uso do == que muita gente aceita. x == null é verdadeiro para
+null e para undefined, e para mais nada.
+
+Onde se erra: achar que o === resolve tudo. Duas listas com os mesmos itens
+não são iguais para ele, porque são duas listas. Isso volta quando você
+chegar a elas.

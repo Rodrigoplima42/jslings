@@ -1,0 +1,23 @@
+Funções em uma linha
+
+Uma função pequena, com a palavra function, chaves e return, tem mais
+enfeite que conteúdo. A forma com seta tira o que sobra.
+
+    const soma = (a, b) => a + b;
+    const dado = () => 4;
+    soma(2, 3)   // 5
+    dado()       // 4
+
+Sem parâmetros, os parênteses ficam vazios. Com um só, eles podem até sair,
+mas mantê-los não faz mal.
+
+Ela brilha quando a função é passada para outra, como você verá nas listas:
+
+    ["sol", "nuvem"].map((palavra) => palavra.length)   // [3, 5]
+
+Há duas diferenças. Ela é guardada em uma variável, então só pode ser usada
+depois daquela linha. E ela não tem um this próprio, o que vai importar nos
+objetos.
+
+Onde se erra: misturar símbolos parecidos. A seta é um = seguido de um >. O
+=> não tem nada a ver com o >=, que compara.

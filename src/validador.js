@@ -1,4 +1,4 @@
-// Para quem mexe no conteúdo: confere se todo original falha, toda solução passa e há dicas.
+// Para quem mexe no conteúdo: confere se todo original falha, toda solução passa e há dicas e teoria.
 
 import { availableParallelism } from "node:os";
 import { avaliar } from "./executor.js";
@@ -31,6 +31,7 @@ async function conferir(exercicio) {
   const solucao = await avaliar(exercicio, exercicio.solucao);
   if (solucao.situacao !== "passou") problemas.push(`a solução não passa: ${resumir(solucao)}`);
   if (exercicio.dicas.length < MINIMO_DICAS) problemas.push(`tem menos de ${MINIMO_DICAS} dicas`);
+  if (!exercicio.teoria) problemas.push("falta a teoria");
   return problemas;
 }
 

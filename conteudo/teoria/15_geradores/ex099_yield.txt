@@ -1,0 +1,25 @@
+Uma função que faz pausas
+
+Chamar um gerador não roda nada. Devolve um objeto que sabe continuar. Cada
+next anda até o próximo yield e para ali, com todas as variáveis guardadas.
+
+    function* semaforo() {
+      yield "verde";
+      yield "amarelo";
+      yield "vermelho";
+    }
+
+    const s = semaforo();
+    s.next()          // { value: "verde", done: false }
+    s.next().value    // "amarelo"
+    [...semaforo()]   // ["verde", "amarelo", "vermelho"]
+
+O for...of e os três pontos usam o next por você, até done ser true. É o
+mesmo combinado que faz listas, textos, Map e Set funcionarem com eles.
+
+Um gerador só calcula o que alguém pede. Por isso pode descrever algo sem
+fim, e ocupar pouca memória.
+
+Onde se erra: pedir tudo a um gerador infinito. Os três pontos tentam ir até
+o fim, que não existe, e o programa cai por falta de memória. Pare com
+break, ou peça uma quantidade certa.

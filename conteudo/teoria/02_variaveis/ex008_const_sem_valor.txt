@@ -1,0 +1,25 @@
+Vazia não vale
+
+Um let sem valor começa com undefined, e pode receber outro depois. Com
+const, isso seria inútil: ela ficaria presa ao undefined para sempre. Por
+isso o JavaScript nem aceita.
+
+    let a;
+    a   // undefined
+    a = 5;
+    a   // 5
+    const b;   // SyntaxError
+
+Como é um erro de escrita, ele aparece antes de o programa começar.
+
+Dá para criar várias de uma vez, separadas por vírgulas. Cada uma precisa do
+seu valor:
+
+    const largura = 4, altura = 3;
+    largura * altura   // 12
+
+O costume, porém, é uma por linha, que é mais fácil de ler e de mudar.
+
+Onde se erra: usar let só porque o valor depende de uma condição. Mais
+adiante você verá um jeito de escolher entre dois valores em uma linha só, e
+aí o const volta a servir.

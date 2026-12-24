@@ -1,0 +1,28 @@
+De quem é este dado?
+
+Um molde serve a muitos objetos. Quando um método roda, ele precisa saber de
+qual deles está falando, e é o this que diz.
+
+    class Termometro {
+      constructor(graus) {
+        this.graus = graus;
+      }
+      emFahrenheit() {
+        return this.graus * 1.8 + 32;
+      }
+      ferve() {
+        return this.emFahrenheit() >= 212;
+      }
+    }
+
+    new Termometro(100).emFahrenheit()   // 212
+    new Termometro(30).ferve()           // false
+
+Até para chamar outro método do mesmo objeto o this é necessário.
+
+Em Java e em C#, ele costuma ser opcional. Aqui, um nome solto é sempre uma
+variável comum, procurada em volta da função, e nunca um campo.
+
+Onde se erra: não receber erro nenhum. Se existir uma variável com aquele
+nome fora da classe, o método a usa, calmamente, e a conta sai com o valor
+errado.

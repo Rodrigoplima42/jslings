@@ -1,0 +1,23 @@
+A mesma ou uma igual
+
+Dois livros do mesmo título são iguais, mas não são o mesmo livro. Para
+listas e objetos, o === faz a segunda pergunta.
+
+    const a = [1];
+    const b = a;
+    a === b       // true
+    a === [1]     // false
+    [] === []     // false
+
+Cada par de colchetes cria uma lista nova, então nem duas vazias são a
+mesma.
+
+Não há no JavaScript um operador que compare por dentro. O Node tem uma
+função para isso, e é ela que o teste.igual destes exercícios usa. Em uma
+página, cada um escreve a sua ou usa uma biblioteca.
+
+Onde se erra: comparar item por item e esquecer o tamanho. Se a primeira
+lista é o começo da segunda, todos os itens dela batem:
+
+    const curta = [1, 2], longa = [1, 2, 3];
+    curta.every((item, i) => item === longa[i])   // true
