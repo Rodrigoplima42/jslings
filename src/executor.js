@@ -15,7 +15,7 @@ const MEMORIA = 200; // MB
  * O tempo de processador, em segundos, só serve para o caso de o jslings ser morto e deixar para
  * trás um exercício que não termina.
  */
-const COM_LIMITES = 'ulimit -c 0 -t 20; exec "$0" "$@"';
+const COM_LIMITES = 'ulimit -c 0; ulimit -t 20; exec "$0" "$@"';
 
 const { NODE_OPTIONS, FORCE_COLOR, ...ambiente } = process.env;
 const temporario = mkdtempSync(join(tmpdir(), "jslings-"));
