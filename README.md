@@ -18,6 +18,8 @@ snakelings, do crablings e do typelings.
 
 Precisa do Node.js 22 ou mais novo. Não há mais nada para instalar.
 
+**Para ler ou imprimir:** a teoria deste curso também está em uma [apostila em PDF](https://github.com/Rodrigoplima42/buglings-curse/blob/main/pdf/apostila-javascript.pdf), com desenhos. A numeração é a mesma dos exercícios.
+
 ## Como usar
 
 ```sh
